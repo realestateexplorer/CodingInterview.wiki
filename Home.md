@@ -22,10 +22,10 @@ public class Solution {
 Given two strings s and t, return true if t is an anagram of s, and false otherwise.
 
 An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.
------------
+***
 Dictionary<char, int> sCounts = new Dictionary<char, int>();
 sCounts[s[i]] = 1 + (sCounts.ContainsKey(s[i]) ? sCounts[s[i]] : 0);
-------------
+***
 public class Solution {
     public bool IsAnagram(string s, string t) {
         if (s.Length != t.Length) return false;
@@ -53,11 +53,10 @@ Given an array of integers nums and an integer target, return indices of the two
 You may assume that each input would have exactly one solution, and you may not use the same element twice.
 
 You can return the answer in any order.
--------------------
+***
 Dictionary<int, int> indices = new Dictionary<int, int>();
 indices.ContainsKey(diff)
-----------------------
-
+***
 public class Solution {
     public int[] TwoSum(int[] nums, int target) {
         Dictionary<int, int> indices = new Dictionary<int, int>();
@@ -75,10 +74,10 @@ public class Solution {
 
 ### [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 Given an array of strings strs, group the anagrams together. You can return the answer in any order.
-----------------------
+***
 var groups = new Dictionary<string, IList<string>>();
 char[] hash = new char[26];
-------------------------------
+***
 An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.
 public class Solution {
     public IList<IList<string>> GroupAnagrams(string[] strs) {
@@ -102,10 +101,10 @@ public class Solution {
 
 ### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Given an integer array nums and an integer k, return the k most frequent elements. You may return the answer in any order.
--------------------------------------
+***
 int[] arr = new int[k];
 var dict = new Dictionary<int, int>();
----------------------
+***
 public class Solution {
     public int[] TopKFrequent(int[] nums, int k) {
         int[] arr = new int[k];
@@ -142,9 +141,9 @@ Given an integer array nums, return an array answer such that answer[i] is equal
 The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer.
 
 You must write an algorithm that runs in O(n) time and without using the division operation.
----------------------------
+***
 int[] res = new int[nums.Length];    
------------------------
+***
 public class Solution {
     public int[] ProductExceptSelf(int[] nums) {
         int prefix = 1, postfix = 1;
@@ -167,11 +166,11 @@ public class Solution {
 Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
 
 Please implement encode and decode
-----------------
+***
 return string.Concat(strs.SelectMany(s=>  $"{s.Length}#{s}"));
 var res = new List<string>();
 int.TryParse(s.Substring(i, j-i), out var len);
-----------------
+***
 public class Codec {
 
    public string encode(IList<string> strs) {
@@ -198,12 +197,11 @@ public class Codec {
    }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Longest Consecutive Sequence
-https://leetcode.com/problems/longest-consecutive-sequence/
+### [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 Given an unsorted array of integers nums, return the length of the longest consecutive elements sequence.
 
 You must write an algorithm that runs in O(n) time.
+***
 public class Solution {
     public int LongestConsecutive(int[] nums) {
         if (nums.Length < 2) return nums.Length;
@@ -230,12 +228,11 @@ public class Solution {
 
 ## 2. Two Pointers
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Valid Palindrome
-https://leetcode.com/problems/valid-palindrome/
+### [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 A phrase is a palindrome if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.
 
 Given a string s, return true if it is a palindrome, or false otherwise.
+***
 public class Solution {
     public bool IsPalindrome(string s) {
         int left = 0;
@@ -262,7 +259,7 @@ public class Solution {
 Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 
 Notice that the solution set must not contain duplicate triplets.
-
+***
 public class Solution {
     public IList<IList<int>> ThreeSum(int[] nums) {
         List<IList<int>> res = new List<IList<int>>();
@@ -303,6 +300,7 @@ Find two lines that together with the x-axis form a container, such that the con
 Return the maximum amount of water a container can store.
 
 Notice that you may not slant the container.
+***
 public class Solution {
     public int MaxArea(int[] height) {
         int res = 0, area = 0, left = 0, right = height.Length-1;
