@@ -372,10 +372,7 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Longest Repeating Character Replacement
-https://leetcode.com/problems/longest-repeating-character-replacement/
-
+### [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 You are given a string s and an integer k. You can choose any character of the string and change it to any other uppercase English character. You can perform this operation at most k times.
 
 Return the length of the longest substring containing the same letter you can get after performing the above operations.
@@ -401,13 +398,11 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Minimum Window Substring
-https://leetcode.com/problems/minimum-window-substring/
+### [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
 Given two strings s and t of lengths m and n respectively, return the minimum window substring of s such that every character in t (including duplicates) is included in the window. If there is no such substring, return the empty string "".
 
 The testcases will be generated such that the answer is unique.
-
+***
 public class Solution
 {
 
@@ -479,7 +474,7 @@ An input string is valid if:
 Open brackets must be closed by the same type of brackets.
 Open brackets must be closed in the correct order.
 Every close bracket has a corresponding open bracket of the same type.
-
+***
 public class Solution {
     public bool IsValid(string s) {
         var stack = new Stack<char>();
@@ -501,10 +496,8 @@ public class Solution {
     }
 }
 
-5. Binary Search
-
-Find Minimum In Rotated Sorted Array
-https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+## 5. Binary Search
+### [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 Suppose an array of length n sorted in ascending order is rotated between 1 and n times. For example, the array nums = [0,1,2,4,5,6,7] might become:
 
 [4,5,6,7,0,1,2] if it was rotated 4 times.
@@ -514,6 +507,7 @@ Notice that rotating an array [a[0], a[1], a[2], ..., a[n-1]] 1 time results in 
 Given the sorted rotated array nums of unique elements, return the minimum element of this array.
 
 You must write an algorithm that runs in O(log n) time.
+***
 public class Solution {
     public int FindMin(int[] nums) {
         int left = 0, right = nums.Length - 1;
@@ -532,10 +526,7 @@ public class Solution {
         return 0;
     }
 }
-
-Search In Rotated Sorted Array
-https://leetcode.com/problems/search-in-rotated-sorted-array/
-
+### [Search In Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 There is an integer array nums sorted in ascending order (with distinct values).
 
 Prior to being passed to your function, nums is possibly rotated at an unknown pivot index k (1 <= k < nums.length) such that the resulting array is [nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]] (0-indexed). For example, [0,1,2,4,5,6,7] might be rotated at pivot index 3 and become [4,5,6,7,0,1,2].
@@ -569,12 +560,10 @@ public class Solution {
     }
 }
 
-6. Linked List
-
-Reverse Linked List
-https://leetcode.com/problems/reverse-linked-list/
+## 6. Linked List
+### [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)
 Given the head of a singly linked list, reverse the list, and return the reversed list.
-
+***
 /**
  * Definition for singly-linked list.
  * public class ListNode {
@@ -602,14 +591,15 @@ public class Solution
         return prev;
     }
 }
+### [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
 
-Merge Two Sorted Lists
-https://leetcode.com/problems/merge-two-sorted-lists/
+
 You are given the heads of two sorted linked lists list1 and list2.
 
 Merge the two lists in a one sorted list. The list should be made by splicing together the nodes of the first two lists.
 
 Return the head of the merged linked list.
+***
 /**
  * Definition for singly-linked list.
  * public class ListNode {
@@ -648,9 +638,7 @@ public class Solution {
 }
 
 ## 7. Trees
-
-Invert Binary Tree
-https://leetcode.com/problems/invert-binary-tree/
+### [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
 Given the root of a binary tree, invert the tree, and return its root.
 
 /**
@@ -682,9 +670,7 @@ public class Solution
         return root;
     }
 }
-
-Maximum Depth of Binary Tree
-https://leetcode.com/problems/maximum-depth-of-binary-tree/
+### [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
 Given the root of a binary tree, return its maximum depth.
 
 A binary tree's maximum depth is the number of nodes along the longest path from the root node down to the farthest leaf node.
@@ -710,9 +696,7 @@ public class Solution
         return 1 + Math.Max(MaxDepth(root.left), MaxDepth(root.right));
     }
 }
-
-Same Tree
-https://leetcode.com/problems/same-tree/
+### [Same Tree](https://leetcode.com/problems/same-tree/)
 Given the roots of two binary trees p and q, write a function to check if they are the same or not.
 
 Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.
@@ -740,9 +724,7 @@ public class Solution {
             IsSameTree(p.right, q.right);
     }
 }
-
-Subtree of Another Tree
-https://leetcode.com/problems/subtree-of-another-tree/
+### [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
 Given the roots of two binary trees root and subRoot, return true if there is a subtree of root with the same structure and node values of subRoot and false otherwise.
 
 A subtree of a binary tree tree is a tree that consists of a node in tree and all of this node's descendants. The tree tree could also be considered as a subtree of itself.
@@ -787,8 +769,7 @@ public class Solution {
 ## 14. 2-D Dynamic Programming
 
 ## 15. Bit Manipulation
-Number of 1 Bits
-https://leetcode.com/problems/number-of-1-bits/
+### [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)
 Write a function that takes the binary representation of an unsigned integer and returns the number of '1' bits it has (also known as the Hamming weight).
 
 Note:
