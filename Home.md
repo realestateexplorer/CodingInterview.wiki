@@ -74,7 +74,6 @@ public class Solution {
 }
 
 ### [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
-
 Given an array of strings strs, group the anagrams together. You can return the answer in any order.
 ----------------------
 var groups = new Dictionary<string, IList<string>>();
@@ -101,8 +100,7 @@ public class Solution {
     }
 }
 
-Top K Frequent Elements
-https://leetcode.com/problems/top-k-frequent-elements/
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Given an integer array nums and an integer k, return the k most frequent elements. You may return the answer in any order.
 -------------------------------------
 int[] arr = new int[k];
@@ -138,6 +136,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Product of Array Except Self
 https://leetcode.com/problems/product-of-array-except-self/
 Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i].
@@ -166,7 +165,7 @@ public class Solution {
     }
 }
 
-
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Encode and Decode Strings
 https://www.lintcode.com/problem/659/
 Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
@@ -203,6 +202,7 @@ public class Codec {
    }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Longest Consecutive Sequence
 https://leetcode.com/problems/longest-consecutive-sequence/
 Given an unsorted array of integers nums, return the length of the longest consecutive elements sequence.
@@ -232,8 +232,9 @@ public class Solution {
 }
 
 
-2. Two Pointers
+## 2. Two Pointers
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Valid Palindrome
 https://leetcode.com/problems/valid-palindrome/
 A phrase is a palindrome if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.
@@ -261,6 +262,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 3Sum
 https://leetcode.com/problems/3sum/
 Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
@@ -299,6 +301,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Container With Most Water
 https://leetcode.com/problems/container-with-most-water/
 You are given an integer array height of length n. There are n vertical lines drawn such that the two endpoints of the ith line are (i, 0) and (i, height[i]).
@@ -329,8 +332,8 @@ public class Solution {
 }
 
 
-3 Sliding Window
-
+## 3 Sliding Window
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Best Time to Buy And Sell Stock
 https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 You are given an array prices where prices[i] is the price of a given stock on the ith day.
@@ -352,6 +355,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Longest Substring Without Repeating Characters
 https://leetcode.com/problems/longest-substring-without-repeating-characters/
 
@@ -376,6 +380,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Longest Repeating Character Replacement
 https://leetcode.com/problems/longest-repeating-character-replacement/
 
@@ -404,6 +409,7 @@ public class Solution {
     }
 }
 
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Minimum Window Substring
 https://leetcode.com/problems/minimum-window-substring/
 Given two strings s and t of lengths m and n respectively, return the minimum window substring of s such that every character in t (including duplicates) is included in the window. If there is no such substring, return the empty string "".
@@ -471,9 +477,9 @@ public class Solution
     }
 }
 
+## 4. Stack
 
-4. Stack
-
+### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 Valid Parentheses
 https://leetcode.com/problems/valid-parentheses/
 Given a string s containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.
