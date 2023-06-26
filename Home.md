@@ -136,9 +136,7 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Product of Array Except Self
-https://leetcode.com/problems/product-of-array-except-self/
+### [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i].
 
 The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer.
@@ -165,9 +163,7 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Encode and Decode Strings
-https://www.lintcode.com/problem/659/
+### [Encode and Decode Strings](https://www.lintcode.com/problem/659/)
 Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
 
 Please implement encode and decode
