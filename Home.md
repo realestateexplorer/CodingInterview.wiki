@@ -6,17 +6,17 @@ Given an integer array nums, return true if any value appears at least twice in 
 HashSet<int> set = new HashSet<int>();
 set.Contains(x)
 -----------
-`public class Solution {`
-    `public bool ContainsDuplicate(int[] nums) {`
-        `HashSet<int> set = new HashSet<int>();`
+public class Solution {
+    public bool ContainsDuplicate(int[] nums) {
+        HashSet<int> set = new HashSet<int>();
         
-        `foreach (int x in nums){`
-            `if (set.Contains(x)) return true;`
-            `set.Add(x);`
-        `}`
-        `return false;`
-    `}`
-`}`
+        foreach (int x in nums){
+            if (set.Contains(x)) return true;
+            set.Add(x);
+        }
+        return false;
+    }
+}
 
 ### [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
 Given two strings s and t, return true if t is an anagram of s, and false otherwise.
