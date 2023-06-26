@@ -258,9 +258,7 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-3Sum
-https://leetcode.com/problems/3sum/
+### [3Sum](https://leetcode.com/problems/3sum/)
 Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 
 Notice that the solution set must not contain duplicate triplets.
@@ -297,9 +295,7 @@ public class Solution {
     }
 }
 
-### [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-Container With Most Water
-https://leetcode.com/problems/container-with-most-water/
+### [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
 You are given an integer array height of length n. There are n vertical lines drawn such that the two endpoints of the ith line are (i, 0) and (i, height[i]).
 
 Find two lines that together with the x-axis form a container, such that the container contains the most water.
