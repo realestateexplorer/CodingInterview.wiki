@@ -1,3 +1,5 @@
+Annotations in .Net Core: https://levelup.gitconnected.com/20-important-data-annotations-in-asp-net-core-mvc-f0935dd91661
+
 ## 1. Arrays & Hashing
 
 ### [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
