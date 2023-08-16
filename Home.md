@@ -1,5 +1,6 @@
 Annotations in .Net Core: https://levelup.gitconnected.com/20-important-data-annotations-in-asp-net-core-mvc-f0935dd91661
 Entity Framework: https://learn.microsoft.com/en-us/ef/efcore-and-ef6/
+https://learn.microsoft.com/en-us/aspnet/core/security/authorization/simple?view=aspnetcore-7.0
 
 ## 1. Arrays & Hashing
 
