@@ -1,3 +1,6 @@
+### Git
+[7 Git Tips To Overcome Your Fear of Version Control](https://www.youtube.com/watch?v=TPyfM8ns_MY)
+
 https://dotnetfiddle.net/
 
 Annotations in .Net Core: https://levelup.gitconnected.com/20-important-data-annotations-in-asp-net-core-mvc-f0935dd91661
