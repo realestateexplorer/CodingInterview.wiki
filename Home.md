@@ -1,4 +1,9 @@
-### DotNetMastery
+### [DotNetMastery](https://www.youtube.com/@DotNetMastery)
+
+[Learn ASP.NET Core MVC (.NET 6) - Full Course](https://www.youtube.com/watch?v=hZ1DASYd9rk)
+
+[https://github.com/bhrugen/Bulky/tree/3d83a49c70ebf3ed043e9415a0dcd782f62f5bf7](https://github.com/bhrugen/Bulky/tree/3d83a49c70ebf3ed043e9415a0dcd782f62f5bf7)
+
 [Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
 
 [https://github.com/bhrugen/Mango_Microservices](https://github.com/bhrugen/Mango_Microservices)
