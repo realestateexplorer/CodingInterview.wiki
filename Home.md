@@ -8,6 +8,10 @@
 
 [https://github.com/bhrugen/Mango_Microservices](https://github.com/bhrugen/Mango_Microservices)
 
+### Interview Questions And Answers
+
+[Top C# Interview Questions And Answers | C# Interview Preparation | C# Training | Simplilearn](https://www.youtube.com/watch?v=1u5E_GiXF9M)
+
 ### Git
 [7 Git Tips To Overcome Your Fear of Version Control](https://www.youtube.com/watch?v=TPyfM8ns_MY)
 
