@@ -1,3 +1,8 @@
+### Kafka
+
+[Apache Kafka - 2022 Edition {.NET 6 Consumer and Producer, Docker containerized Kafka services}](https://www.youtube.com/watch?v=A4Y7z6wFRk0)
+[https://github.com/choudhurynirjhar](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbDdwZVotYm5semFmVFJGLS0yTUFHWC1IbkhyZ3xBQ3Jtc0trR25vM0NZV0p0Rzl3Nzktd2tQZU9wcnNXQ2tXaHB5QjN5b0I0cFRtYURycXRrTnV5VmRValhiRm05NlNiY0VNdW5mbWt6akQ2NFhtY2p6X19SeXRBYVY1T1ozREIwSTNFdm1vS0RYbkpRa3AyTUxlOA&q=https%3A%2F%2Fgithub.com%2Fchoudhurynirjhar&v=A4Y7z6wFRk0)
+
 ### [DotNetMastery](https://www.youtube.com/@DotNetMastery)
 
 [Learn ASP.NET Core MVC (.NET 6) - Full Course](https://www.youtube.com/watch?v=hZ1DASYd9rk)
@@ -7,6 +12,9 @@
 [Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
 
 [https://github.com/bhrugen/Mango_Microservices](https://github.com/bhrugen/Mango_Microservices)
+
+[RESTful API with .NET Core (.NET 7) - Full Course for Beginners](https://www.youtube.com/watch?v=_uZYOgzYheU)
+[https://github.com/bhrugen](https://github.com/bhrugen)
 
 ### Interview Questions And Answers
 
