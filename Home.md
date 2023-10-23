@@ -1,6 +1,10 @@
+[Implement API Gateways with Ocelot](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/implement-api-gateways-with-ocelot)
+
 ### ADO.Net Core
 
 [How To: Create API CRUD Operations in .NET 6 using ADO.NET](https://fikemifemi-fred.hashnode.dev/how-to-create-api-crud-operations-in-net-6-using-adonet)
+
+https://www.yogihosting.com/ado-net-aspnet-core/
 
 ### Kafka
 
