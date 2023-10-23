@@ -1,3 +1,7 @@
+### ADO.Net Core
+
+[How To: Create API CRUD Operations in .NET 6 using ADO.NET](https://fikemifemi-fred.hashnode.dev/how-to-create-api-crud-operations-in-net-6-using-adonet)
+
 ### Kafka
 
 [Apache Kafka - 2022 Edition {.NET 6 Consumer and Producer, Docker containerized Kafka services}](https://www.youtube.com/watch?v=A4Y7z6wFRk0)
