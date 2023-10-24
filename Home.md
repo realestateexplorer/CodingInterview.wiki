@@ -3,7 +3,9 @@
 
 ### Coding Droplets
 
-[[Microservice Architecture](https://www.youtube.com/playlist?list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)](https://www.youtube.com/watch?v=gPInkLCfalE&list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)
+[Microservice Architecture](https://www.youtube.com/playlist?list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)
+
+[Microservice Architecture](https://www.youtube.com/watch?v=gPInkLCfalE&list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)
 
 [Ocelot API Gateway JWT Authentication Tutorial](https://www.youtube.com/watch?v=P2osfctiHAc)
 
