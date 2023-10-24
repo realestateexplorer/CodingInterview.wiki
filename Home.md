@@ -1,5 +1,12 @@
 [Implement API Gateways with Ocelot](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/implement-api-gateways-with-ocelot)
 
+
+### Coding Droplets
+
+[[Microservice Architecture](https://www.youtube.com/playlist?list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)](https://www.youtube.com/watch?v=gPInkLCfalE&list=PLzewa6pjbr3JQKhB_U_FiuYwQC70i-TyU)
+
+[Ocelot API Gateway JWT Authentication Tutorial](https://www.youtube.com/watch?v=P2osfctiHAc)
+
 ### ADO.Net Core
 
 [How To: Create API CRUD Operations in .NET 6 using ADO.NET](https://fikemifemi-fred.hashnode.dev/how-to-create-api-crud-operations-in-net-6-using-adonet)
