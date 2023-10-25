@@ -1,3 +1,9 @@
+### Dapper
+
+[Nihira Techiees](https://www.youtube.com/@NihiraTechiees)
+
+[.NET 7.0 Web API CRUD actions using dapper and SqlServer](https://www.youtube.com/watch?v=wErQH7foJIY)
+
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
 
