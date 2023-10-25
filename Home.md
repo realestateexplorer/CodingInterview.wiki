@@ -6,6 +6,14 @@
 
 [https://github.com/nihira2020/LearnDapper](https://github.com/nihira2020/LearnDapper)
 
+[.NET 7.0 Tutorial](https://www.youtube.com/playlist?list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU)
+
+[.NET 7.0 Web API Full course with CRUD actions, Authentication, FileHandling & IIS Deployment - 2023](https://www.youtube.com/watch?v=zNRVz7dgfuE)
+
+[https://github.com/nihira2020/WEBAPI_CORE_7](https://github.com/nihira2020/WEBAPI_CORE_7)
+
+[https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql](https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql)
+
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
 
