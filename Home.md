@@ -4,6 +4,15 @@
 [SavvyNik](https://www.youtube.com/@SavvyNik)
 [The Git Flow - A Guide to Using Git Effectively for Beginners - Crash Course on Linux](https://www.youtube.com/watch?v=zTgXYR4PZ04)
 
+[Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)
+[Git Tutorial for Absolute Beginners](https://www.youtube.com/watch?v=CvUiKWv2-C0)
+[https://courses.davegray.codes/git-cheatsheet-for-beginners](https://courses.davegray.codes/git-cheatsheet-for-beginners)
+
+### Git Cheat Sheet
+[git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
+[Git Cheat Sheet – 50 Git Commands You Should Know](https://www.freecodecamp.org/news/git-cheat-sheet/)
+
 ### [Questpond](https://www.youtube.com/@questpondvideos)
 [Azure DevOps Step by Step Tutorial for Beginners | DevOps Tutorial](https://www.youtube.com/watch?v=aonA7Kb7WGE)
 
