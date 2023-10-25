@@ -1,6 +1,9 @@
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
 
+[SavvyNik](https://www.youtube.com/@SavvyNik)
+[The Git Flow - A Guide to Using Git Effectively for Beginners - Crash Course on Linux](https://www.youtube.com/watch?v=zTgXYR4PZ04)
+
 ### [Questpond](https://www.youtube.com/@questpondvideos)
 [Azure DevOps Step by Step Tutorial for Beginners | DevOps Tutorial](https://www.youtube.com/watch?v=aonA7Kb7WGE)
 
