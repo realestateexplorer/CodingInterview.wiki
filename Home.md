@@ -18,6 +18,8 @@
 [worker services in .NET 7.0 | create windows services in .NET 7.0 (Serilog + Dependency injection)](https://www.youtube.com/watch?v=NCQD6UkwrtA&list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU&index=7)
 [https://github.com/nihira2020/Userupdateservice](https://github.com/nihira2020/Userupdateservice)
 
+[Noor Codelogics](https://www.youtube.com/@noorcodelogics8588)
+
 [How to Use ADO .NET in ASP MVC .NET 6 Core application?](https://www.youtube.com/watch?v=QN4gKyCEzHA)
 [Blazor .NET 7 CRUD using ADO.NET & Stored Procedures | Blazor CRUD Operations | C# Blazor CRUD](https://www.youtube.com/watch?v=TCLLVz8Wk3A)
 
