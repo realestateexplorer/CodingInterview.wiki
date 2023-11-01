@@ -1,5 +1,7 @@
 ### Entity Framework Core
 
+[Entity Framework documentation hub](https://learn.microsoft.com/en-us/ef/)
+
 [Entity Framework Core for Beginners](https://www.youtube.com/watch?v=SryQxUeChMc&list=PLdo4fOcmZ0oX7uTkjYwvCJDG2qhcSzwZ6)
 
 Microsoft
