@@ -8,6 +8,10 @@ Microsoft
 
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
+Ravindra Devrani
+
+[Apply searching, sorting and pagination in asp.net core mvc (server side)](https://www.youtube.com/watch?v=-G6U34wifN4)
+
 Kaushik Roy Chowdhury
 
 [How to Do Pagination of Web API in ASP NET 6.0 with EFCore ?](https://www.youtube.com/watch?v=jitUg6uumxw)
