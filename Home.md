@@ -1,3 +1,7 @@
+### Entity Framework Core
+
+[Entity Framework Core for Beginners](https://www.youtube.com/watch?v=SryQxUeChMc&list=PLdo4fOcmZ0oX7uTkjYwvCJDG2qhcSzwZ6)
+
 Microsoft
 
 [ASP.NET Web API Video 2012](https://learn.microsoft.com/en-us/aspnet/web-api/videos/getting-started/aspnet-web-api)
