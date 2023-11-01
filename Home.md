@@ -8,6 +8,10 @@ Microsoft
 
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
+tutorialsEU - C#
+
+[ASP.net Pagination - Adding a pagination system to a Web API](https://www.youtube.com/watch?v=fhomCI3bsIM)
+
 [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
 [Adding Filtering, Sorting And Pagination To a REST API | .NET 7](https://www.youtube.com/watch?v=X8zRvXbirMU)
 
