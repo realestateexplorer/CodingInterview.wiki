@@ -1,5 +1,8 @@
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
+[Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
+[Adding Filtering, Sorting And Pagination To a REST API | .NET 7](https://www.youtube.com/watch?v=X8zRvXbirMU)
+
 ### .NET 8
 
 [Shawn Wildermuth]()
