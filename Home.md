@@ -1,3 +1,9 @@
+Microsoft
+
+[ASP.NET Core MVC with EF Core - tutorial series](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-8.0)
+
+[aspnetcore/data/ef-mvc/intro/samples/cu-final](aspnetcore/data/ef-mvc/intro/samples/cu-final)
+
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
 [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
