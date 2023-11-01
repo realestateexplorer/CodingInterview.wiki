@@ -1,5 +1,7 @@
 Microsoft
 
+[ASP.NET Web API Video 2012](https://learn.microsoft.com/en-us/aspnet/web-api/videos/getting-started/aspnet-web-api)
+
 [ASP.NET Core MVC with EF Core - tutorial series](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-8.0)
 
 [aspnetcore/data/ef-mvc/intro/samples/cu-final](aspnetcore/data/ef-mvc/intro/samples/cu-final)
