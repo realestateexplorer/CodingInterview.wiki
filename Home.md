@@ -11,6 +11,7 @@ Microsoft
 Ravindra Devrani
 
 [Apply searching, sorting and pagination in asp.net core mvc (server side)](https://www.youtube.com/watch?v=-G6U34wifN4)
+[https://drive.google.com/file/d/1jS7_fl7wc0yoinS1vNDGH8ctu3bKVwax/view](https://drive.google.com/file/d/1jS7_fl7wc0yoinS1vNDGH8ctu3bKVwax/view)
 
 Kaushik Roy Chowdhury
 
