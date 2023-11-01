@@ -8,6 +8,12 @@ Microsoft
 
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
+Kaushik Roy Chowdhury
+
+[How to Do Pagination of Web API in ASP NET 6.0 with EFCore ?](https://www.youtube.com/watch?v=jitUg6uumxw)
+
+[https://github.com/krchome/ASPNET6WebApiDemo](https://github.com/krchome/ASPNET6WebApiDemo)
+
 tutorialsEU - C#
 
 [ASP.net Pagination - Adding a pagination system to a Web API](https://www.youtube.com/watch?v=fhomCI3bsIM)
