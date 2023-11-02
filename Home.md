@@ -73,6 +73,12 @@ tutorialsEU - C#
 [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
 [Adding Filtering, Sorting And Pagination To a REST API | .NET 7](https://www.youtube.com/watch?v=X8zRvXbirMU)
 
+[CodAffection](https://www.youtube.com/@CodAffection)
+
+[Asp.Net Core Web API CRUD with Angular 16](https://www.youtube.com/watch?v=OZGdKYzUYvU&list=PLjC4UKOOcfDQtElvsn1ZCAHatLtqDrTgQ)
+
+[httpsgithub.comCodAffectionAsp.Net-Core-Web-API-CRUD-Operations-with-Angular-16.git](httpsgithub.comCodAffectionAsp.Net-Core-Web-API-CRUD-Operations-with-Angular-16.git)
+
 ### .NET 8
 
 [Shawn Wildermuth]()
