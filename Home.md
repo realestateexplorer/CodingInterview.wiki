@@ -1,3 +1,11 @@
+### REST API testing
+
+Adam Driscoll
+
+[Call REST APIs with Invoke-RestMethod in PowerShell](https://www.youtube.com/watch?v=wpquzkKGxVM)
+
+[https://github.com/adamdriscoll/youtube/tree/main/PowerShell/Calling%20REST%20APIs%20with%20Invoke-RestMethod%20in%20PowerShell](https://github.com/adamdriscoll/youtube/tree/main/PowerShell/Calling%20REST%20APIs%20with%20Invoke-RestMethod%20in%20PowerShell)
+
 ### Entity Framework Core
 
 [Entity Framework documentation hub](https://learn.microsoft.com/en-us/ef/)
