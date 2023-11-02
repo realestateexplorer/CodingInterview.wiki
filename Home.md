@@ -14,6 +14,20 @@ Microsoft
 
 [Iamluckydeveloper](https://www.youtube.com/@Iamluckydeveloper)
 
+[Create Database Structure Using Visual Studio DB Project | .NET 7 WEB API - Tutorial 3](https://www.youtube.com/watch?v=Pm6TS9R4opo&list=PL5M4ov_Ptqakp99MB6Jlraii8f_wmfR-u&index=4)
+7:09
+CREATE TABLE [dbo].[Companies]
+(
+[Id] VARCHAR(22) NOT NULL
+[PagingOrder] INT NOT NULL IDENTITY(1,1)
+[Name] VARCHAR(50) NOT NULL
+[Address] VARCHAR(60) NOT NULL
+[Country] VARCHAR(50) NOT NULL
+CONSTRAINT [PK_Companies] PRIMARY KEY CLUSTERED ([ID} ASC)
+CONSTRAINT [UK_Companies_PagingOrder] UNIQUE NONCLUSTERED (PagingOrder)
+INDEX [IX_Companies_Name] NONCLUSTERED (Name)
+)
+
 Ravindra Devrani
 
 [Apply searching, sorting and pagination in asp.net core mvc (server side)](https://www.youtube.com/watch?v=-G6U34wifN4)
