@@ -18,14 +18,33 @@ Microsoft
 7:09
 CREATE TABLE [dbo].[Companies]
 (
-[Id] VARCHAR(22) NOT NULL
-[PagingOrder] INT NOT NULL IDENTITY(1,1)
-[Name] VARCHAR(50) NOT NULL
-[Address] VARCHAR(60) NOT NULL
-[Country] VARCHAR(50) NOT NULL
-CONSTRAINT [PK_Companies] PRIMARY KEY CLUSTERED ([ID} ASC)
-CONSTRAINT [UK_Companies_PagingOrder] UNIQUE NONCLUSTERED (PagingOrder)
+[Id] VARCHAR(22) NOT NULL,
+[PagingOrder] INT NOT NULL IDENTITY(1,1),
+[Name] VARCHAR(50) NOT NULL,
+[Address] VARCHAR(60) NOT NULL,
+[Country] VARCHAR(50) NOT NULL,
+CONSTRAINT [PK_Companies] PRIMARY KEY CLUSTERED ([ID} ASC),
+CONSTRAINT [UK_Companies_PagingOrder] UNIQUE NONCLUSTERED (PagingOrder),
 INDEX [IX_Companies_Name] NONCLUSTERED (Name)
+)
+
+CREATE TABLE [dbo].[Employees]
+(
+[Id] VARCHAR(22) NOT NULL,
+[PagingOrder] INT NOT NULL IDENTITY(1,1),
+[Name] VARCHAR(50) NOT NULL,
+[Age] INT NOT NULL,
+[Position] VARCHAR(60) NOT NULL,
+[CompanyId] VARCHAR(50) NOT NULL,
+[IsArchived] BIT NOT NULL DEFAULT 0,
+[CreatedOn] DATETIME NOT NULL DEFAULT GETDATE(),
+[ModifiedOn] DATETIME NOT NULL DEFAULT GETDATE(),
+[Salary] DECIMAL(10,2) NOT NULL,
+CONSTRAINT [PK_Employees] PRIMARY KEY CLUSTERED ([ID} ASC),
+CONSTRAINT [UK_Employees_Companies] FOREIGN KEY ([CompanyId]) REFERENCES [dbo].[tblCompanies] ([Id]),
+CONSTRAINT [UK_Employees_Employees] UNIQUE NONCLUSTERED (PagingOrder),
+INDEX [IX_Employees_CreatedOn] NONCLUSTERED (CreatedOn),
+INDEX [IX_Employees_Name] NONCLUSTERED (Name)
 )
 
 Ravindra Devrani
