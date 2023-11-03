@@ -97,6 +97,10 @@ tutorialsEU - C#
 
 [.NET 8 Authentication with Identity in a Web API with Bearer Tokens & Cookies](https://www.youtube.com/watch?v=8J3nuUegtL4)
 
+[Frank Liu](https://www.youtube.com/@FrankLiuSoftware)
+
+[Web API Development in .NET 8 in 2 Hours | ASP.NET CORE | RESTFUL API](https://www.youtube.com/watch?v=SsnpkRNhpmk)
+
 ### Editor
 [Your instant dev environment](https://github.com/codespaces)
 
