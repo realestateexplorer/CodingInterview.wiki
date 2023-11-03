@@ -79,6 +79,12 @@ tutorialsEU - C#
 
 [httpsgithub.comCodAffectionAsp.Net-Core-Web-API-CRUD-Operations-with-Angular-16.git](httpsgithub.comCodAffectionAsp.Net-Core-Web-API-CRUD-Operations-with-Angular-16.git)
 
+[Study Mash](https://www.youtube.com/@StudyMash)
+
+[Build Real App in Angular 11 and .Net Core Web API](https://www.youtube.com/watch?v=xKsdnnOXvAs&list=PL_NVFNExoAxclqXo9fLAeP0G2Qp56Fu8C)
+
+[https://github.com/webtrainer-in/HSPA](https://github.com/webtrainer-in/HSPA)
+
 ### .NET 8
 
 [Shawn Wildermuth]()
