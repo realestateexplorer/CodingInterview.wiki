@@ -171,6 +171,8 @@ ScholarHat
 
 https://codewithgopi.blogspot.com/
 
+[Full CRUD Operations Using ASP.NET Core And ADO.NET | CRUD with SQL Stored Procedure | .Net 7.0](https://www.youtube.com/watch?v=7OjZf6IyFxU)
+
 
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
