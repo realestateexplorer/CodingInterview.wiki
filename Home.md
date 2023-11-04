@@ -120,21 +120,45 @@ tutorialsEU - C#
 
 [https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql](https://github.com/nihira2020/Database/blob/main/Test_DB_Script.sql)
 
+### AutoMapper
+
+https://automapper.org/
+
 # ADO.NET
+
+Microsoft
+
+[Homepage for client programming to Microsoft SQL Server](https://learn.microsoft.com/en-us/sql/connect/homepage-sql-connection-programming?view=sql-server-ver16)
+
 [worker services in .NET 7.0 | create windows services in .NET 7.0 (Serilog + Dependency injection)](https://www.youtube.com/watch?v=NCQD6UkwrtA&list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU&index=7)
 [https://github.com/nihira2020/Userupdateservice](https://github.com/nihira2020/Userupdateservice)
 
 [Noor Codelogics](https://www.youtube.com/@noorcodelogics8588)
 
 [How to Use ADO .NET in ASP MVC .NET 6 Core application?](https://www.youtube.com/watch?v=QN4gKyCEzHA)
+
 [Blazor .NET 7 CRUD using ADO.NET & Stored Procedures | Blazor CRUD Operations | C# Blazor CRUD](https://www.youtube.com/watch?v=TCLLVz8Wk3A)
 
+[https://github.com/NoorNashad/BlazorCRUDAppNet7](https://github.com/NoorNashad/BlazorCRUDAppNet7)
+
 [Digital TechJoint](https://www.youtube.com/@DigitalTECHJOINT)
+
 [How to use ADO.NET in ASP.NET Core web application](https://www.youtube.com/watch?v=ox3x3JQHCgo)
+
+[How To Implement CRUD Operations in ASP.NET Using ADO.NET - Complete Guide](https://www.youtube.com/watch?v=6MLLzFZ6P2w)
 
 ScholarHat
 
 [ADO.NET with ASP.NET Core | ADO.NET Tutorial For Beginners](https://www.youtube.com/watch?v=etXFpPwMSqw)
+
+[CodeWithGopi](https://www.youtube.com/@CodeWithGopi)
+
+[CRUD Operations Using ASP.NET Core And ADO.NET | With SQL Stored Procedures | .Net 7.0](https://www.youtube.com/watch?v=M1d-DdD067s)
+
+[https://github.com/gpaptechnologies](https://github.com/gpaptechnologies)
+
+https://codewithgopi.blogspot.com/
+
 
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
