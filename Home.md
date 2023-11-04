@@ -132,6 +132,10 @@ tutorialsEU - C#
 [Digital TechJoint](https://www.youtube.com/@DigitalTECHJOINT)
 [How to use ADO.NET in ASP.NET Core web application](https://www.youtube.com/watch?v=ox3x3JQHCgo)
 
+ScholarHat
+
+[ADO.NET with ASP.NET Core | ADO.NET Tutorial For Beginners](https://www.youtube.com/watch?v=etXFpPwMSqw)
+
 ### Git
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
 
