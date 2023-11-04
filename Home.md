@@ -130,6 +130,8 @@ Microsoft
 
 [Homepage for client programming to Microsoft SQL Server](https://learn.microsoft.com/en-us/sql/connect/homepage-sql-connection-programming?view=sql-server-ver16)
 
+[ADO.NET – Create Records in ASP.NET Core](https://www.yogihosting.com/create-records-ado-net-aspnet-core/)
+
 [worker services in .NET 7.0 | create windows services in .NET 7.0 (Serilog + Dependency injection)](https://www.youtube.com/watch?v=NCQD6UkwrtA&list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU&index=7)
 [https://github.com/nihira2020/Userupdateservice](https://github.com/nihira2020/Userupdateservice)
 
