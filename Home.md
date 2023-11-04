@@ -132,6 +132,10 @@ Microsoft
 
 [ADO.NET – Create Records in ASP.NET Core](https://www.yogihosting.com/create-records-ado-net-aspnet-core/)
 
+[CRUD Operations Using ASP.NET Core And ADO.NET](https://www.c-sharpcorner.com/article/crud-operations-using-asp-net-core-and-ado-net/)
+
+[https://github.com/shamimuddin1419/CRUD-operations-using-ASP.NET-Core-and-ADO.NET](https://github.com/shamimuddin1419/CRUD-operations-using-ASP.NET-Core-and-ADO.NET)
+
 [worker services in .NET 7.0 | create windows services in .NET 7.0 (Serilog + Dependency injection)](https://www.youtube.com/watch?v=NCQD6UkwrtA&list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU&index=7)
 [https://github.com/nihira2020/Userupdateservice](https://github.com/nihira2020/Userupdateservice)
 
