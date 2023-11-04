@@ -134,6 +134,12 @@ Microsoft
 
 [CRUD Operations Using ASP.NET Core And ADO.NET](https://www.c-sharpcorner.com/article/crud-operations-using-asp-net-core-and-ado-net/)
 
+[Biswa Ranjan](https://www.youtube.com/@BiswaRanjan)
+
+[How to Implement ADO .NET with ASP .NET Core 7.0](https://www.youtube.com/watch?v=JzXPZjKDFG0)
+
+[https://shorturl.at/AEIJV](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmxZRGs4ejcwYTBWU01nZXl1a2ljQTFFdFZxd3xBQ3Jtc0ttZnVNeWk1Um1OcmJ2d1dWODM0dlBlNkxLUzlSajRPM2U5c1ljVVR4TXA5T2hjYmsxb0RzZEwtazdsQTA0UFFrZjFLUFAzLXFjZ1cwZXA0dlRNTWJuNHl2QjhqdWZJVmV5Umc2TEJ3UW1DcEF0c09Xbw&q=https%3A%2F%2Fshorturl.at%2FAEIJV&v=JzXPZjKDFG0)
+
 [https://github.com/shamimuddin1419/CRUD-operations-using-ASP.NET-Core-and-ADO.NET](https://github.com/shamimuddin1419/CRUD-operations-using-ASP.NET-Core-and-ADO.NET)
 
 [worker services in .NET 7.0 | create windows services in .NET 7.0 (Serilog + Dependency injection)](https://www.youtube.com/watch?v=NCQD6UkwrtA&list=PLfyWdpsiUiPCwx4-ovE56exNzwVwAIPgU&index=7)
