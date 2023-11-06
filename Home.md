@@ -124,6 +124,16 @@ tutorialsEU - C#
 
 https://automapper.org/
 
+### LINQ
+[freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
+
+[Advanced C# – LINQ Tutorial](https://www.youtube.com/watch?v=5l2qA3Pc83M)
+
+https://github.com/GavinLonDigital/ThePretendCompanyApplication
+https://github.com/GavinLonDigital/LINQExamples_1
+https://github.com/GavinLonDigital/LINQExamples_2
+https://github.com/GavinLonDigital/LINQExamples_3
+
 # ADO.NET
 
 Microsoft
