@@ -134,6 +134,12 @@ https://github.com/GavinLonDigital/LINQExamples_1
 https://github.com/GavinLonDigital/LINQExamples_2
 https://github.com/GavinLonDigital/LINQExamples_3
 
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[Creating Dashboards with .NET 8’s New Metrics!](https://www.youtube.com/watch?v=A2pKhNQoQUU)
+
+[https://github.com/Elfocrash](https://github.com/Elfocrash)
+
 # ADO.NET
 
 Microsoft
