@@ -1,3 +1,11 @@
+### OpenAi
+
+[The DotNet Office](https://www.youtube.com/@TheDotNetOffice)
+
+[Integrate OpenAI with .NET Core and Angular15 | ChatGPT Completions In .NET Core Web API & Angular15](https://www.youtube.com/watch?v=Ckty94DDhzc)
+
+[https://github.com/TheDotNetOffice/OpenAI-with-DotnetCore-and-Angular15](https://github.com/TheDotNetOffice/OpenAI-with-DotnetCore-and-Angular15)
+
 ### REST API testing
 
 Adam Driscoll
