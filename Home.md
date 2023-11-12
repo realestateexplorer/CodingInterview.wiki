@@ -4,7 +4,7 @@
 
 [C# and LINQ For Data Access with EF Core | .NET Conf: Focus on MAUI](https://www.youtube.com/watch?v=i6UpskpyEiA)
 
-[https://aka.ms/efdocs](https://aka.ms/efdocs)
+[Entity Framework documentation hub](https://aka.ms/efdocs)
 
 ### OpenAi
 
