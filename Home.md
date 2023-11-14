@@ -1,6 +1,6 @@
 ### Azure Service Fabric
 
-jumpstartCS
+[jumpstartCS](https://www.youtube.com/@jumpstartCS)
 
 [Azure Service Fabric Tutorial](https://www.youtube.com/playlist?list=PLalrWAGybpB_dBdtvLXUjOFp78X97lren)
 
