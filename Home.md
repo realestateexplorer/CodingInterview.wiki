@@ -1,5 +1,7 @@
 ### Azure Service Fabric
 
+[Azure Service Fabric documentation](https://learn.microsoft.com/en-us/azure/service-fabric/)
+
 [jumpstartCS](https://www.youtube.com/@jumpstartCS)
 
 [Azure Service Fabric Tutorial](https://www.youtube.com/playlist?list=PLalrWAGybpB_dBdtvLXUjOFp78X97lren)
