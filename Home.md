@@ -1,3 +1,9 @@
+### Azure Service Fabric
+
+jumpstartCS
+
+[Azure Service Fabric Tutorial](https://www.youtube.com/playlist?list=PLalrWAGybpB_dBdtvLXUjOFp78X97lren)
+
 ### CodeSpaces
 
 [https://psychic-guide-5xxpj5rpx97c4vp4.github.dev/](https://psychic-guide-5xxpj5rpx97c4vp4.github.dev/)
