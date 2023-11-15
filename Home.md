@@ -231,6 +231,9 @@ https://codewithgopi.blogspot.com/
 
 
 ### Git
+
+[10 Git Commands Every Developer Should Know](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/)
+
 [Introduction to Git | Git Architecture | Azure DevOps Tutorial | An IT Professional](https://www.youtube.com/watch?v=zKPrS1n9FBk)
 
 [SavvyNik](https://www.youtube.com/@SavvyNik)
