@@ -1,3 +1,11 @@
+### HangFire
+
+[Hangfire](https://www.hangfire.io/)
+
+Coding Droplets
+
+[Hangfire - Hangfire in .Net Core | Hangfire Asp.Net Core](https://www.youtube.com/watch?v=lsP5ZjcFtMM)
+
 ### Azure Service Fabric
 
 [Azure Service Fabric documentation](https://learn.microsoft.com/en-us/azure/service-fabric/)
