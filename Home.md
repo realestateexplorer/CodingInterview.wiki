@@ -1,3 +1,11 @@
+### .NET Aspire overview
+
+[.NET Aspire overview](https://learn.microsoft.com/en-us/dotnet/aspire/get-started/aspire-overview)
+
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[https://www.youtube.com/watch?v=DORZA_S7f9w](https://www.youtube.com/watch?v=DORZA_S7f9w)
+
 ### HangFire
 
 [Hangfire](https://www.hangfire.io/)
