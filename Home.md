@@ -1,6 +1,10 @@
 ### .NET Aspire overview
 
+[.NET Aspire documentation (Preview)](https://learn.microsoft.com/en-us/dotnet/aspire/)
+
 [.NET Aspire overview](https://learn.microsoft.com/en-us/dotnet/aspire/get-started/aspire-overview)
+
+[https://github.com/dotnet/aspire-samples](https://github.com/dotnet/aspire-samples)
 
 [Nick Chapsas](https://www.youtube.com/@nickchapsas)
 
