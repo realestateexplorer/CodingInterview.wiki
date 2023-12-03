@@ -1,3 +1,11 @@
+### HttpClient
+
+[gavilanch3](https://www.youtube.com/@gavilanch3803)
+
+[HttpClient in C#](https://www.youtube.com/playlist?list=PLiG4KxH00ZpnmuSsIrQ3IGTUUfl_Gl1AH)
+
+[https://github.com/gavilanch/HttpClientTutorialEng](https://github.com/gavilanch/HttpClientTutorialEng)
+
 ### .NET Aspire overview
 
 [.NET Aspire documentation (Preview)](https://learn.microsoft.com/en-us/dotnet/aspire/)
