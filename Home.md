@@ -1,3 +1,13 @@
+### Console
+
+[Cronin Technology](https://www.youtube.com/@cronintechnology9901)
+
+[Creating a C# console application with dependency injection](https://www.youtube.com/watch?v=y4BNWvdgccs)
+
+Afresh Developer
+
+[06 - .NET Core Console Application - AppSettings](https://www.youtube.com/watch?app=desktop&v=Js14cajHOTI)
+
 ### HttpClient
 
 [gavilanch3](https://www.youtube.com/@gavilanch3803)
