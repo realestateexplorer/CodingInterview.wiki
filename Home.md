@@ -6,7 +6,11 @@
 
 Afresh Developer
 
-[06 - .NET Core Console Application - AppSettings](https://www.youtube.com/watch?app=desktop&v=Js14cajHOTI)
+[.NET Core Console Application](https://www.youtube.com/playlist?list=PLeTzx0f5ImZ8uCyckGrR_epFXsFJagh0u)
+
+[BoostMyTool](https://www.youtube.com/@BoostMyTool)
+
+[How to read appsettings.json in ASP.NET Core (.NET 7) | Read appsettings.json Parameters](https://www.youtube.com/watch?v=KdUX6K0FzbM)
 
 ### HttpClient
 
