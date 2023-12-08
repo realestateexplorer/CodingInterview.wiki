@@ -1,3 +1,9 @@
+### Service Fabric
+
+jumpstartCS
+
+[Azure Service Fabric Tutorial](https://www.youtube.com/playlist?list=PLalrWAGybpB_dBdtvLXUjOFp78X97lren)
+
 ### Console
 
 [Cronin Technology](https://www.youtube.com/@cronintechnology9901)
