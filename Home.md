@@ -1,3 +1,9 @@
+### Azure Service Bus
+
+Rahul Nath
+
+[AZURE SERVICE BUS QUEUE - Getting Started | Azure Series](https://www.youtube.com/watch?v=sjgG3Q2GbeA)
+
 ### Service Fabric
 
 jumpstartCS
