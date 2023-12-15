@@ -6,6 +6,10 @@ Rahul Nath
 
 [https://rahulpnath.visualstudio.com/YouTube%20Samples/_git/service-bus-queues](https://rahulpnath.visualstudio.com/YouTube%20Samples/_git/service-bus-queues)
 
+[AZURE SERVICE BUS TOPICS & SUBSCRIPTIONS- Getting Started | Azure Series](https://www.youtube.com/watch?v=YFKrguSrOAM)
+
+[https://rahulpnath.visualstudio.com/DefaultCollection/YouTube%20Samples/_git/service-bus-topics](https://rahulpnath.visualstudio.com/DefaultCollection/YouTube%20Samples/_git/service-bus-topics)
+
 ### Service Fabric
 
 jumpstartCS
