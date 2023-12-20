@@ -4,6 +4,10 @@
 
 [Azure Cognitive Search | Create an Azure Cognitive Search index in Azure portal | Azure AI Tutorial](https://www.youtube.com/watch?v=r1X9I0Bs6ls)
 
+[Microsoft Azure](https://www.youtube.com/@MicrosoftAzure)
+
+[Introducing Vector Search in Azure Cognitive Search | Azure Friday](https://www.youtube.com/watch?v=Bd9LWW4cxEU)
+
 ### Azure Service Bus
 
 Rahul Nath
