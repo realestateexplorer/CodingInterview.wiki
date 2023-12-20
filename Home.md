@@ -1,3 +1,9 @@
+### Azure Search
+
+[Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
+
+[Azure Cognitive Search | Create an Azure Cognitive Search index in Azure portal | Azure AI Tutorial](https://www.youtube.com/watch?v=r1X9I0Bs6ls)
+
 ### Azure Service Bus
 
 Rahul Nath
