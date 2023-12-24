@@ -1,3 +1,19 @@
+### Dapper
+
+[IAmTimCorey](https://www.youtube.com/@IAmTimCorey)
+
+[C# Data Access: Complex Objects with Dapper](C# Data Access: Complex Objects with Dapper)
+
+[Simple C# Data Access with Dapper and SQL - Minimal API Project Part 1](https://www.youtube.com/watch?v=dwMFg6uxQ0I)
+
+[Minimal API in .NET 6 Using Dapper and SQL - Minimal API Project Part 2](https://www.youtube.com/watch?v=5tYSO5mAjXs&t=5s)
+
+### Azure AI
+
+[Azure AI Studio](https://ai.azure.com/)
+
+[https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+
 ### Azure Search
 
 [Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
@@ -39,6 +55,10 @@ Afresh Developer
 [BoostMyTool](https://www.youtube.com/@BoostMyTool)
 
 [How to read appsettings.json in ASP.NET Core (.NET 7) | Read appsettings.json Parameters](https://www.youtube.com/watch?v=KdUX6K0FzbM)
+
+[IAmTimCorey](https://www.youtube.com/@IAmTimCorey)
+
+[.NET Core Console App with Dependency Injection, Logging, and Settings](https://www.youtube.com/watch?v=GAOCe-2nXqc)
 
 ### HttpClient
 
