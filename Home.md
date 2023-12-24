@@ -2,7 +2,7 @@
 
 [IAmTimCorey](https://www.youtube.com/@IAmTimCorey)
 
-[C# Data Access: Complex Objects with Dapper](C# Data Access: Complex Objects with Dapper)
+[C# Data Access: Complex Objects with Dapper](https://www.youtube.com/watch?v=n7mGEh4_06c)
 
 [Simple C# Data Access with Dapper and SQL - Minimal API Project Part 1](https://www.youtube.com/watch?v=dwMFg6uxQ0I)
 
