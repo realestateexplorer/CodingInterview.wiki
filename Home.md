@@ -8,6 +8,8 @@
 
 [Minimal API in .NET 6 Using Dapper and SQL - Minimal API Project Part 2](https://www.youtube.com/watch?v=5tYSO5mAjXs&t=5s)
 
+[Advanced Dapper in C# - SQL Transactions, Mulitple DataSets, UDTs, and more](https://www.youtube.com/watch?v=eKkh5Xm0OlU)
+
 ### Azure AI
 
 [Azure AI Studio](https://ai.azure.com/)
