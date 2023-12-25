@@ -14,11 +14,19 @@
 
 [Advanced Dapper in C# - SQL Transactions, Mulitple DataSets, UDTs, and more](https://www.youtube.com/watch?v=eKkh5Xm0OlU)
 
-### Azure AI
+### AI
 
 [Azure AI Studio](https://ai.azure.com/)
 
 [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+
+[Azure AI Studio deep dive demo](https://www.youtube.com/watch?v=Qes7p5w8Tz8&t=5s)
+
+[Build your own copilots with Azure AI Studio](https://www.youtube.com/watch?v=3hZorLy6JiA)
+
+[Dave Ebbelaar](https://www.youtube.com/@daveebbelaar)
+
+[How to Build an AI Document Chatbot in 10 Minutes](https://www.youtube.com/watch?v=riXpu1tHzl0)
 
 ### Azure Search
 
