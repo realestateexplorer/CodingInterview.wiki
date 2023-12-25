@@ -28,6 +28,10 @@
 
 [How to Build an AI Document Chatbot in 10 Minutes](https://www.youtube.com/watch?v=riXpu1tHzl0)
 
+[https://www.projectpro.io/](https://www.projectpro.io/)
+
+[https://www.kaggle.com/](https://www.kaggle.com/)
+
 ### Azure Search
 
 [Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
