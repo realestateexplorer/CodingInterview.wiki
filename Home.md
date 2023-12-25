@@ -32,6 +32,12 @@
 
 [https://www.kaggle.com/](https://www.kaggle.com/)
 
+[Hugging Face + Langchain in 5 mins | Access 200k+ FREE AI models for your AI apps](https://www.youtube.com/watch?v=_j7JEDWuqLE)
+
+[https://huggingface.co/](https://huggingface.co/)
+
+[https://www.langchain.com/](https://www.langchain.com/)
+
 ### Azure Search
 
 [Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
