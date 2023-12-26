@@ -38,6 +38,8 @@
 
 [https://www.langchain.com/](https://www.langchain.com/)
 
+[https://www.pinecone.io/](https://www.pinecone.io/)
+
 ### Azure Search
 
 [Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
