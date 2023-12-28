@@ -70,6 +70,10 @@ jumpstartCS
 
 ### Console
 
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[This is Best Way To Create CLI Apps in .NET](https://www.youtube.com/watch?v=4KHFrbJHCHc)
+
 [Cronin Technology](https://www.youtube.com/@cronintechnology9901)
 
 [Creating a C# console application with dependency injection](https://www.youtube.com/watch?v=y4BNWvdgccs)
