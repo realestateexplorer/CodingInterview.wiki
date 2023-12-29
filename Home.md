@@ -52,6 +52,8 @@
 
 [Introducing Vector Search in Azure Cognitive Search | Azure Friday](https://www.youtube.com/watch?v=Bd9LWW4cxEU)
 
+[Azure for .NET developers](https://learn.microsoft.com/en-us/dotnet/azure/)
+
 [Azure SDK Releases](https://azure.github.io/azure-sdk/releases/latest/dotnet.html)
 
 [Azure SDK for .NET](https://azure.github.io/azure-sdk-for-net/index.html)
