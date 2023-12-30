@@ -44,6 +44,8 @@
 
 ### Azure Search
 
+[Azure AI Document Intelligence Code Samples](https://github.com/microsoft/Form-Recognizer-Toolkit/tree/main/SampleCode)
+
 [Microsoft Developer](https://www.youtube.com/@MicrosoftDeveloper)
 
 [Elevate your document management with Azure AI Document Intelligence](https://www.youtube.com/watch?v=ucEnSLUpuNM)
