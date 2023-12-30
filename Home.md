@@ -42,6 +42,10 @@
 
 ### Azure Search
 
+[Microsoft Developer](https://www.youtube.com/@MicrosoftDeveloper)
+
+[Elevate your document management with Azure AI Document Intelligence](https://www.youtube.com/watch?v=ucEnSLUpuNM)
+
 [Announcing general availability of vector search and semantic ranker in Azure AI Search](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/announcing-general-availability-of-vector-search-and-semantic/ba-p/3978525)
 
 [C# (CSharp) Microsoft.Azure.Search SearchIndexClient Examples](https://csharp.hotexamples.com/examples/Microsoft.Azure.Search/SearchIndexClient/-/php-searchindexclient-class-examples.html)
