@@ -42,6 +42,10 @@
 
 ### Azure Search
 
+[Announcing general availability of vector search and semantic ranker in Azure AI Search](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/announcing-general-availability-of-vector-search-and-semantic/ba-p/3978525)
+
+[C# (CSharp) Microsoft.Azure.Search SearchIndexClient Examples](https://csharp.hotexamples.com/examples/Microsoft.Azure.Search/SearchIndexClient/-/php-searchindexclient-class-examples.html)
+
 [Azure AI Search documentation](https://learn.microsoft.com/en-us/azure/search/)
 
 [Praveen Borra - Cloud Learning Path](https://www.youtube.com/@PraveenBorra)
