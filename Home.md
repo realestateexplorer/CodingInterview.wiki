@@ -20,6 +20,8 @@
 
 [Azure AI | Document Intelligence Studio](https://documentintelligence.ai.azure.com/)
 
+[Azure AI Studio Examples](https://github.com/Azure-Samples/azureai-samples)
+
 [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
 [Azure AI Studio deep dive demo](https://www.youtube.com/watch?v=Qes7p5w8Tz8&t=5s)
@@ -43,6 +45,8 @@
 [https://www.pinecone.io/](https://www.pinecone.io/)
 
 ### Azure Search
+
+[C# samples for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/samples-dotnet)
 
 [Azure AI Document Intelligence Code Samples](https://github.com/microsoft/Form-Recognizer-Toolkit/tree/main/SampleCode)
 
