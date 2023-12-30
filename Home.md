@@ -18,6 +18,8 @@
 
 [Azure AI Studio](https://ai.azure.com/)
 
+[Azure AI | Document Intelligence Studio](https://documentintelligence.ai.azure.com/)
+
 [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
 [Azure AI Studio deep dive demo](https://www.youtube.com/watch?v=Qes7p5w8Tz8&t=5s)
