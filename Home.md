@@ -1,3 +1,7 @@
+### Learning
+
+[freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
+
 ### Azure
 
 [Azure products](https://azure.microsoft.com/en-us/products)
