@@ -24,6 +24,8 @@
 
 ### AI
 
+[A private ChatGPT with all the knowledge from your company](https://www.privategpt.io/#projects)
+
 [Azure AI Studio](https://ai.azure.com/)
 
 [Azure AI | Document Intelligence Studio](https://documentintelligence.ai.azure.com/)
