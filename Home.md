@@ -54,6 +54,10 @@
 
 [Azure AI Document Intelligence Code Samples](https://github.com/microsoft/Form-Recognizer-Toolkit/tree/main/SampleCode)
 
+[Manage your Azure AI Search service with REST APIs](https://learn.microsoft.com/en-us/azure/search/search-manage-rest#create-or-update-a-service)
+
+[Create an Azure AI Search service in the portal](https://learn.microsoft.com/en-us/azure/search/search-create-service-portal)
+
 [Microsoft Developer](https://www.youtube.com/@MicrosoftDeveloper)
 
 [Elevate your document management with Azure AI Document Intelligence](https://www.youtube.com/watch?v=ucEnSLUpuNM)
@@ -77,6 +81,10 @@
 [Azure SDK Releases](https://azure.github.io/azure-sdk/releases/latest/dotnet.html)
 
 [Azure SDK for .NET](https://azure.github.io/azure-sdk-for-net/index.html)
+
+## Powershell
+
+[Manage your Azure AI Search service with PowerShell](https://learn.microsoft.com/en-us/azure/search/search-manage-powershell)
 
 ### Azure Service Bus
 
