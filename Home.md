@@ -58,6 +58,8 @@
 
 ### Azure Search
 
+[Quickstart: Create a search index in PowerShell using REST APIs](https://learn.microsoft.com/en-us/azure/search/search-get-started-powershell)
+
 [C# samples for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/samples-dotnet)
 
 [Azure AI Document Intelligence Code Samples](https://github.com/microsoft/Form-Recognizer-Toolkit/tree/main/SampleCode)
