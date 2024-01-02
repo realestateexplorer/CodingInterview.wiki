@@ -26,6 +26,8 @@
 
 [PrivateGPT 2.0 - FULLY LOCAL Chat With Docs (PDF, TXT, HTML, PPTX, DOCX, and more)](https://www.youtube.com/watch?v=XFiof0V3nhA)
 
+[PrivateGPT Installation](https://gist.github.com/mberman84/9b3c281ae5e3e92b7e946f6a09787cde)
+
 [A private ChatGPT with all the knowledge from your company](https://www.privategpt.io/#projects)
 
 [Azure AI Studio](https://ai.azure.com/)
