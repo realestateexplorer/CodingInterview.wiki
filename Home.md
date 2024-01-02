@@ -60,6 +60,8 @@
 
 ### Azure Search
 
+[How to use Azure.Search.Documents in a C# .NET Application](https://learn.microsoft.com/en-us/azure/search/search-howto-dotnet-sdk)
+
 [Quickstart: Create a search index in PowerShell using REST APIs](https://learn.microsoft.com/en-us/azure/search/search-get-started-powershell)
 
 [C# samples for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/samples-dotnet)
