@@ -26,6 +26,10 @@
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
+[Ollama Is INSANE: Building Open-Source ChatGPT From Scratch (FULLY Local Tutorial)](https://www.youtube.com/watch?v=rIRkxZSn-A8)
+
+[https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26](https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26)
+
 [GPT Pilot ✈️ Build Full Stack Apps with a SINGLE PROMPT (Made for Devs)](https://www.youtube.com/watch?v=iwLe6UWyaS4)
 
 [PrivateGPT 2.0 - FULLY LOCAL Chat With Docs (PDF, TXT, HTML, PPTX, DOCX, and more)](https://www.youtube.com/watch?v=XFiof0V3nhA)
