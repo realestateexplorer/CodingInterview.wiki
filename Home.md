@@ -2,6 +2,7 @@
 
 [Creating a Dynamic Checkbox List in Angular](https://coryrylan.com/blog/creating-a-dynamic-checkbox-list-in-angular)
 [Angular Checkbox Example](https://www.concretepage.com/angular/angular-checkbox)
+[Angular Checkbox Change Event Example](https://www.itsolutionstuff.com/post/angular-checkbox-change-event-exampleexample.html)
 
 ### Car
 
