@@ -50,6 +50,8 @@
 
 [MemGPT + Open-Source Models Tutorial 🔥 Insane Power](https://www.youtube.com/watch?v=QCdQe8CdWV0)
 
+[API For Open-Source Models 🔥 Easily Build With ANY Open-Source LLM](https://www.youtube.com/watch?v=8nZZ2oQhx4E)
+
 [Ollama Is INSANE: Building Open-Source ChatGPT From Scratch (FULLY Local Tutorial)](https://www.youtube.com/watch?v=rIRkxZSn-A8)
 
 [https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26](https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26)
