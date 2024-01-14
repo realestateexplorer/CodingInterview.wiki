@@ -42,6 +42,8 @@
 
 [How to Fine-Tune an LLM with a PDF - Langchain Tutorial](https://www.youtube.com/watch?v=bOS929yCkGE&list=PLp9pLaqAQbY3LbMiQqQ0iwv1W6J10WzZS&index=3)
 
+[notebook for the above](https://colab.research.google.com/drive/1RXTs4FPcFCVb9_ZAWBBxLoYQEcKz37x9)
+
 [MemGPT + Open-Source Models Tutorial 🔥 Insane Power](https://www.youtube.com/watch?v=QCdQe8CdWV0)
 
 [Ollama Is INSANE: Building Open-Source ChatGPT From Scratch (FULLY Local Tutorial)](https://www.youtube.com/watch?v=rIRkxZSn-A8)
