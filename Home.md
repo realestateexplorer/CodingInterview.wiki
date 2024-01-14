@@ -40,6 +40,10 @@
 
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
+[LLM Fine Tuning Crash Course: 1 Hour End-to-End Guide](https://www.youtube.com/watch?v=mrKuDK9dGlg)
+
+[LLM Fine Tuning Crash Course: 1 Hour End-to-End Guide](https://www.youtube.com/watch?v=mrKuDK9dGlg&list=RDCMUC-zVytOQB62OwMhKRi0TDvg&start_radio=1&rv=mrKuDK9dGlg&t=4)
+
 [How to Fine-Tune an LLM with a PDF - Langchain Tutorial](https://www.youtube.com/watch?v=bOS929yCkGE&list=PLp9pLaqAQbY3LbMiQqQ0iwv1W6J10WzZS&index=3)
 
 [notebook for the above](https://colab.research.google.com/drive/1RXTs4FPcFCVb9_ZAWBBxLoYQEcKz37x9)
