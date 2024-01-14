@@ -40,6 +40,8 @@
 
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
+[MemGPT + Open-Source Models Tutorial 🔥 Insane Power](https://www.youtube.com/watch?v=QCdQe8CdWV0)
+
 [Ollama Is INSANE: Building Open-Source ChatGPT From Scratch (FULLY Local Tutorial)](https://www.youtube.com/watch?v=rIRkxZSn-A8)
 
 [https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26](https://gist.github.com/mberman84/a1291cfb08d0a37c3d439028f3bc5f26)
