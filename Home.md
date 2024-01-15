@@ -38,6 +38,8 @@
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
+[AutoGen Studio Tutorial - NO CODE AI Agent Builder (100% Local)](https://www.youtube.com/watch?v=mUEFwUU0IfE)
+
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
 [LLM Fine Tuning Crash Course: 1 Hour End-to-End Guide](https://www.youtube.com/watch?v=mrKuDK9dGlg)
