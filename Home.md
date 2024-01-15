@@ -46,6 +46,8 @@
 
 [AutoGen Studio Tutorial - NO CODE AI Agent Builder (100% Local)](https://www.youtube.com/watch?v=mUEFwUU0IfE)
 
+[AutoGen Tutorial 2.0 🔥 How to Build POWERFUL AI Agents with AutoGen Studio UI](https://www.youtube.com/watch?v=Cl19yWHhc2g)
+
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
 [How To Install ChatDev 👑 An Entire AI Tech Team Building Your Apps (re-upload)](https://www.youtube.com/watch?v=yoAWsIfEzCw)
