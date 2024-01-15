@@ -48,6 +48,10 @@
 
 [notebook for the above](https://colab.research.google.com/drive/1RXTs4FPcFCVb9_ZAWBBxLoYQEcKz37x9)
 
+[Power Each AI Agent With A Different LOCAL LLM (AutoGen + Ollama Tutorial)](https://www.youtube.com/watch?v=y7wMTwJN7rA)
+
+[Using Ollama To Build a FULLY LOCAL "ChatGPT Clone"](https://www.youtube.com/watch?v=rIRkxZSn-A8)
+
 [MemGPT + Open-Source Models Tutorial 🔥 Insane Power](https://www.youtube.com/watch?v=QCdQe8CdWV0)
 
 [API For Open-Source Models 🔥 Easily Build With ANY Open-Source LLM](https://www.youtube.com/watch?v=8nZZ2oQhx4E)
