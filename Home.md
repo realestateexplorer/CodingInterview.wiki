@@ -48,6 +48,8 @@
 
 [AutoGen Tutorial 2.0 🔥 How to Build POWERFUL AI Agents with AutoGen Studio UI](https://www.youtube.com/watch?v=Cl19yWHhc2g)
 
+[Thinking Abacus](https://www.thinkingabacus.com/)
+
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
 [How To Install ChatDev 👑 An Entire AI Tech Team Building Your Apps (re-upload)](https://www.youtube.com/watch?v=yoAWsIfEzCw)
