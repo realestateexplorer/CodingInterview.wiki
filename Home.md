@@ -48,6 +48,8 @@
 
 [Run ANY Open-Source Model LOCALLY (LM Studio Tutorial)](https://www.youtube.com/watch?v=yBI1nPep72Q)
 
+[How To Install ChatDev 👑 An Entire AI Tech Team Building Your Apps (re-upload)](https://www.youtube.com/watch?v=yoAWsIfEzCw)
+
 [LLM Fine Tuning Crash Course: 1 Hour End-to-End Guide](https://www.youtube.com/watch?v=mrKuDK9dGlg)
 
 [LLM Fine Tuning Crash Course: 1 Hour End-to-End Guide](https://www.youtube.com/watch?v=mrKuDK9dGlg&list=RDCMUC-zVytOQB62OwMhKRi0TDvg&start_radio=1&rv=mrKuDK9dGlg&t=4)
