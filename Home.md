@@ -44,6 +44,8 @@
 
 [WorldofAI](https://www.youtube.com/@intheworldofai)
 
+[BentoML: Build, Ship, and Scale Any LLM, RAG, GenAI, Application OR Framework!](https://www.youtube.com/watch?v=TPun8EVYdj8)
+
 [Codeqai: AI Coding Assistant That Semantically Chats with Your Codebase!](https://www.youtube.com/watch?v=RA_jYH05avk)
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
