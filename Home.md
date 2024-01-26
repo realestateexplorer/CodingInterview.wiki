@@ -60,6 +60,8 @@
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
+[GPT-4 Vision + Zapier + MindStudio (INSANE Automations)](https://www.youtube.com/watch?v=paWWWwdZ_es)
+
 [AutoGen Studio 2.0 Tutorial - Skills, Multi-Agent Teams, and REAL WORLD Use Cases (NO CODE)](https://www.youtube.com/watch?v=4ZqJSfV4818)
 
 [AutoGen Studio Tutorial - NO CODE AI Agent Builder (100% Local)](https://www.youtube.com/watch?v=mUEFwUU0IfE)
