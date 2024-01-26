@@ -1,3 +1,7 @@
+### Hosting
+
+[Free Web Hosting That ACTUALLY Works](https://www.youtube.com/watch?v=rrHrcRMRTtQ)
+
 ### Coding
 
 [https://regexr.com/](https://regexr.com/)
