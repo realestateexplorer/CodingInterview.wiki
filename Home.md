@@ -1,5 +1,9 @@
 ### Hosting
 
+[Emit.Reviews](https://www.youtube.com/@Emit.Reviews)
+
+[Free Web Hosting Provider That ACTUALLY Works! (2024)](https://www.youtube.com/watch?v=zbbjAGbBlBE)
+
 [Free Web Hosting That ACTUALLY Works](https://www.youtube.com/watch?v=rrHrcRMRTtQ)
 
 ### Coding
