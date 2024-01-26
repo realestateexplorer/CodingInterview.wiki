@@ -42,6 +42,10 @@
 
 ### AI
 
+[WorldofAI](https://www.youtube.com/@intheworldofai)
+
+[Codeqai: AI Coding Assistant That Semantically Chats with Your Codebase!](https://www.youtube.com/watch?v=RA_jYH05avk)
+
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
 [AutoGen Studio Tutorial - NO CODE AI Agent Builder (100% Local)](https://www.youtube.com/watch?v=mUEFwUU0IfE)
