@@ -52,6 +52,10 @@
 
 ### AI
 
+[Maya Akim](https://www.youtube.com/@maya-akim)
+
+[How I Made AI Assistants Do My Work For Me: CrewAI](https://www.youtube.com/watch?v=kJvXT25LkwA)
+
 [WorldofAI](https://www.youtube.com/@intheworldofai)
 
 [BentoML: Build, Ship, and Scale Any LLM, RAG, GenAI, Application OR Framework!](https://www.youtube.com/watch?v=TPun8EVYdj8)
