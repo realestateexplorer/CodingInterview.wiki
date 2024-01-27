@@ -52,6 +52,12 @@
 
 ### AI
 
+IndyDevDan
+
+[AI Coding Assistants EXPOSED: Tackling 5 BIG Problems (and Solutions) of AI Copilots](https://www.youtube.com/watch?v=-D-M1etGzPw)
+
+Aider + Cursor
+
 [Maya Akim](https://www.youtube.com/@maya-akim)
 
 [How I Made AI Assistants Do My Work For Me: CrewAI](https://www.youtube.com/watch?v=kJvXT25LkwA)
