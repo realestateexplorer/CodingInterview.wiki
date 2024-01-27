@@ -58,6 +58,8 @@
 
 [WorldofAI](https://www.youtube.com/@intheworldofai)
 
+[TaskingAI: Easily Build LLM Apps and Agents With Your Data! (Opensource)](https://www.youtube.com/watch?v=FuQ4yvFnpPA)
+
 [BentoML: Build, Ship, and Scale Any LLM, RAG, GenAI, Application OR Framework!](https://www.youtube.com/watch?v=TPun8EVYdj8)
 
 [Codeqai: AI Coding Assistant That Semantically Chats with Your Codebase!](https://www.youtube.com/watch?v=RA_jYH05avk)
