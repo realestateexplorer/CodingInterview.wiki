@@ -58,6 +58,8 @@
 
 [WorldofAI](https://www.youtube.com/@intheworldofai)
 
+[X-Force: Create AI Agents with a Drag-and-Drop UI on the WEB for FREE!](https://www.youtube.com/watch?v=N26Uu2KpPGU)
+
 [TaskingAI: Easily Build LLM Apps and Agents With Your Data! (Opensource)](https://www.youtube.com/watch?v=FuQ4yvFnpPA)
 
 [BentoML: Build, Ship, and Scale Any LLM, RAG, GenAI, Application OR Framework!](https://www.youtube.com/watch?v=TPun8EVYdj8)
