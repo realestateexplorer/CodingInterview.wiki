@@ -74,6 +74,8 @@ Aider + Cursor
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
+[FINALLY! Open-Source "LLaMA Code" Coding Assistant (Tutorial)](https://www.youtube.com/watch?v=gY_E3QBZ-NE)
+
 [GPT-4 Vision + Zapier + MindStudio (INSANE Automations)](https://www.youtube.com/watch?v=paWWWwdZ_es)
 
 [AutoGen Studio 2.0 Tutorial - Skills, Multi-Agent Teams, and REAL WORLD Use Cases (NO CODE)](https://www.youtube.com/watch?v=4ZqJSfV4818)
