@@ -38,9 +38,11 @@
 
 [https://github.com/itext/itext7-dotnet](https://github.com/itext/itext7-dotnet)
 
-### Dapper
+### C# & Dapper
 
 [IAmTimCorey](https://www.youtube.com/@IAmTimCorey)
+
+[Factory Pattern in C# with Dependency Injection](https://www.youtube.com/watch?v=2PXAfSfvRKY)
 
 [C# Data Access: Complex Objects with Dapper](https://www.youtube.com/watch?v=n7mGEh4_06c)
 
