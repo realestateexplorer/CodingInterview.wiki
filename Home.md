@@ -54,6 +54,10 @@
 
 ### AI
 
+Deploying AI
+
+[Run Code Llama 70B in the cloud](https://www.youtube.com/watch?v=qvkXPt8lcEE)
+
 IndyDevDan
 
 [AI Coding Assistants EXPOSED: Tackling 5 BIG Problems (and Solutions) of AI Copilots](https://www.youtube.com/watch?v=-D-M1etGzPw)
