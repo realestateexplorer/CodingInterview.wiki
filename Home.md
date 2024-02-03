@@ -60,6 +60,10 @@ Deploying AI
 
 [https://github.com/christianrice/demos/tree/454e3a869b55aa04942542b0f3e7447c9d7f43b2/2024_01_30%20-%20Code%20Llama%2070B](https://github.com/christianrice/demos/tree/454e3a869b55aa04942542b0f3e7447c9d7f43b2/2024_01_30%20-%20Code%20Llama%2070B)
 
+[https://www.together.ai/](https://www.together.ai/)
+
+[https://www.anyscale.com/](https://www.anyscale.com/)
+
 IndyDevDan
 
 [AI Coding Assistants EXPOSED: Tackling 5 BIG Problems (and Solutions) of AI Copilots](https://www.youtube.com/watch?v=-D-M1etGzPw)
