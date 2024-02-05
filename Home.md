@@ -1,3 +1,9 @@
+### Transformers
+
+[Vishal Joshi's Tangent](https://vishaljoshi.blogspot.com/)
+
+[Vishal Joshi's Tangent](https://vishaljoshi.blogspot.com/2009/03/web-deployment-webconfig-transformation_23.html)
+
 ### Hosting
 
 [Emit.Reviews](https://www.youtube.com/@Emit.Reviews)
