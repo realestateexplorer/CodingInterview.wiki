@@ -30,6 +30,8 @@
 
 ### Car
 
+[Thermostat Replacement and Coolant Flush - Camry V6](https://www.youtube.com/watch?v=SRRpnMcA6vU)
+
 [2003 Toyota Camry - Replacing Spark Plugs and Ignition Coils](https://www.youtube.com/watch?v=-oCW-m-WLHY)
 
 ### Learning
