@@ -1,4 +1,4 @@
-##$ Conda
+### Conda
 
 conda create -n my_conda_env_with_py311 python=3.11
 
