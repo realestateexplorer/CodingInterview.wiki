@@ -94,6 +94,8 @@ Aider + Cursor
 
 [Matthew Berman](https://www.youtube.com/@matthew_berman)
 
+[AI Agent Tutorial - Automate REAL WORLD Tasks From Scratch](https://www.youtube.com/watch?v=8R7QOJgGyIQ)
+
 [FINALLY! Open-Source "LLaMA Code" Coding Assistant (Tutorial)](https://www.youtube.com/watch?v=gY_E3QBZ-NE)
 
 [https://shop.massedcompute.com/](https://shop.massedcompute.com/)
