@@ -2,7 +2,11 @@
 
 [LightingAi](https://lightning.ai/)
 
+[Managing environments](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment)
+
 conda create -n my_conda_env_with_py311 python=3.11
+
+conda activate myenv
 
 
 ### Transformers
