@@ -1,3 +1,9 @@
+### AutoMapper
+
+[Codewrinkles](https://www.youtube.com/@Codewrinkles)
+
+[AutoMapper and C# – How to Get it Right](https://www.youtube.com/watch?v=6U4rQhKQq1I)
+
 ### Conda
 
 [LightingAi](https://lightning.ai/)
