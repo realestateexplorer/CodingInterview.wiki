@@ -1,3 +1,8 @@
+### Exceptions
+
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+[Don't throw exceptions in C#. Do this instead](https://www.youtube.com/watch?v=a1ye9eGTB98)
+
 ### AutoMapper
 
 [Codewrinkles](https://www.youtube.com/@Codewrinkles)
