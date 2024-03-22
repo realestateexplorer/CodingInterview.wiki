@@ -6,6 +6,8 @@
 
 [Exception Handling in ASP.NET Core – Middleware vs Filters – What's Best?](https://www.youtube.com/watch?v=jrkuJulrFok)
 
+[Exceptions slow your app down 3000 times!](https://www.youtube.com/watch?v=gkZh2LuKxK8)
+
 ### AutoMapper
 
 [Codewrinkles](https://www.youtube.com/@Codewrinkles)
