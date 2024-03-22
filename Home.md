@@ -3,6 +3,7 @@
 [Codewrinkles](https://www.youtube.com/@Codewrinkles)
 
 [AutoMapper and C# – How to Get it Right](https://www.youtube.com/watch?v=6U4rQhKQq1I)
+[Don't Use AutoMapper in C#! Do THIS Instead!](https://www.youtube.com/watch?v=-3BGBfvoUJM)
 
 ### Conda
 
