@@ -94,6 +94,8 @@ Fine Tuning
 
 [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi)
 
+[How to Improve LLMs with RAG (Overview + Python Code)](https://www.youtube.com/watch?v=Ylz779Op9Pw)
+
 [QLoRA—How to Fine-tune an LLM on a Single GPU (w/ Python Code)](https://www.youtube.com/watch?v=XpoKB3usmKc)
 
 Deploying AI
