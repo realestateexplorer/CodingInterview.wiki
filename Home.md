@@ -90,6 +90,12 @@ conda activate myenv
 
 ### AI
 
+Fine Tuning
+
+[Shaw Talebi](https://www.youtube.com/@ShawhinTalebi)
+
+[QLoRA—How to Fine-tune an LLM on a Single GPU (w/ Python Code)](https://www.youtube.com/watch?v=XpoKB3usmKc)
+
 Deploying AI
 
 [Run Code Llama 70B in the cloud](https://www.youtube.com/watch?v=qvkXPt8lcEE)
