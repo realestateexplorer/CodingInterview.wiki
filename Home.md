@@ -246,6 +246,10 @@ Aider + Cursor
 
 ## Powershell
 
+[JackedProgrammer](https://www.youtube.com/@jackedprogrammer)
+
+[PowerShell Tutorials : PSWriteHTML - Part 5 - Charts](https://www.youtube.com/watch?v=P7g6rsESauQ)
+
 [Manage your Azure AI Search service with PowerShell](https://learn.microsoft.com/en-us/azure/search/search-manage-powershell)
 
 ### Azure Service Bus
