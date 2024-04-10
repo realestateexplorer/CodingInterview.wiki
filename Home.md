@@ -1,5 +1,7 @@
 ### JSON Schema
 
+[JSON Schema Validation in C#](https://www.youtube.com/watch?v=mQxXCd8RCew)
+
 [Working with JSON Schema in Visual Studio](https://www.youtube.com/watch?v=o-UwdUe-YsI)
 
 ### Exceptions
