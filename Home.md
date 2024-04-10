@@ -1,3 +1,7 @@
+### JSON Schema
+
+[Working with JSON Schema in Visual Studio](https://www.youtube.com/watch?v=o-UwdUe-YsI)
+
 ### Exceptions
 
 [Nick Chapsas](https://www.youtube.com/@nickchapsas)
