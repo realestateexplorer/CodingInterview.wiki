@@ -1,3 +1,9 @@
+### Local AI
+
+[NetworkChuck](https://www.youtube.com/@NetworkChuck)
+
+[host ALL your AI locally](https://www.youtube.com/watch?v=Wjrdr0NU4Sk)
+
 ### JSON Schema
 
 [JSON Schema Validation in C#](https://www.youtube.com/watch?v=mQxXCd8RCew)
