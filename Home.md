@@ -1,3 +1,9 @@
+### Databases
+
+[AI RoundTable](https://www.youtube.com/@airoundtable)
+
+[Chat with SQL and Tabular Databases using LLM Agents (DON'T USE RAG!)](https://www.youtube.com/watch?v=ZtltjSjFPDg)
+
 ### Local AI
 
 [NetworkChuck](https://www.youtube.com/@NetworkChuck)
