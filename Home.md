@@ -28,6 +28,8 @@
 
 [Exceptions slow your app down 3000 times!](https://www.youtube.com/watch?v=gkZh2LuKxK8)
 
+[API Error Messages for a GOOD Developer Experience](https://www.youtube.com/watch?v=NCh-N8JOCXA)
+
 ### AutoMapper
 
 [Codewrinkles](https://www.youtube.com/@Codewrinkles)
