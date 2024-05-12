@@ -4,6 +4,8 @@
 
 [host ALL your AI locally](https://www.youtube.com/watch?v=Wjrdr0NU4Sk)
 
+[you STILL need a website RIGHT NOW!! (yes, even in 2024)](https://www.youtube.com/watch?v=EXfFBEuCAr0)
+
 ### JSON Schema
 
 [JSON Schema Validation in C#](https://www.youtube.com/watch?v=mQxXCd8RCew)
