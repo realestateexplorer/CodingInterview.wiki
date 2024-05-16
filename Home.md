@@ -12,6 +12,10 @@
 
 [you STILL need a website RIGHT NOW!! (yes, even in 2024)](https://www.youtube.com/watch?v=EXfFBEuCAr0)
 
+GenAILearniverse
+
+[Learn by Doing: Build 50 Gen AI Projects from Scratch](https://www.youtube.com/watch?v=jaYN-iwgw2g)
+
 ### JSON Schema
 
 [JSON Schema Validation in C#](https://www.youtube.com/watch?v=mQxXCd8RCew)
