@@ -10,6 +10,8 @@
 
 [Avoid Returning Null From Methods – There Is a Better Way To Write Them!](https://www.youtube.com/watch?v=HRLdcMil7Ec)
 
+[Manage Nulls Like a Boss and Never Fail!](https://www.youtube.com/watch?v=mLTD8DECCVQ)
+
 ### Databases
 
 [AI RoundTable](https://www.youtube.com/@airoundtable)
