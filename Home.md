@@ -20,6 +20,8 @@
 
 [Chat with SQL and Tabular Databases using LLM Agents (DON'T USE RAG!)](https://www.youtube.com/watch?v=ZtltjSjFPDg)
 
+[Host your Database for Free on Github Pages](https://www.youtube.com/watch?v=cYP0k_shdWc)
+
 ### Local AI
 
 [NetworkChuck](https://www.youtube.com/@NetworkChuck)
