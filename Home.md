@@ -12,6 +12,8 @@
 
 [Manage Nulls Like a Boss and Never Fail!](https://www.youtube.com/watch?v=mLTD8DECCVQ)
 
+[The Lesson About GUID IDs I Learned the Hard Way](https://www.youtube.com/watch?v=n17U7ntLMt4)
+
 ### Databases
 
 [AI RoundTable](https://www.youtube.com/@airoundtable)
