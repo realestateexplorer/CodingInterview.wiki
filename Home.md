@@ -1,3 +1,15 @@
+### Returning Null
+
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[The Right Way to Check for Null in C#](https://www.youtube.com/watch?v=wqDYj0be_og)
+
+[Should you stop returning "null"? | Functional C#](https://www.youtube.com/watch?v=OJjVvPINlYA)
+
+[Zoran Horvat](https://www.youtube.com/@zoran-horvat)
+
+[Avoid Returning Null From Methods – There Is a Better Way To Write Them!](https://www.youtube.com/watch?v=HRLdcMil7Ec)
+
 ### Databases
 
 [AI RoundTable](https://www.youtube.com/@airoundtable)
