@@ -1,4 +1,6 @@
-### Returning Null
+### Returning Null and C# AI
+
+[Building your first AI Agent with the Semantic Kernel SDK and C#](https://www.youtube.com/watch?v=ZIBSD8ECuiw)
 
 [Nick Chapsas](https://www.youtube.com/@nickchapsas)
 
@@ -23,6 +25,8 @@
 [Host your Database for Free on Github Pages](https://www.youtube.com/watch?v=cYP0k_shdWc)
 
 ### Local AI
+
+[Get your own custom Phi-3-mini for your use cases](https://www.youtube.com/watch?v=U5jU4YJodJo)
 
 [NetworkChuck](https://www.youtube.com/@NetworkChuck)
 
