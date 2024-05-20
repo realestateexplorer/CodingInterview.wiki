@@ -1,3 +1,13 @@
+### API related
+
+[Hasan Aboul Hasan](https://www.youtube.com/@hasanaboulhasan)
+
+[https://learnwithhasan.com/](https://learnwithhasan.com/)
+
+[Sell This Digital Product To Beat The Competition Today!](Sell This Digital Product To Beat The Competition Today!)
+
+[How To Make Money with APIs & AI (Full Guide)](https://www.youtube.com/watch?v=9ywA1hgWKG4)
+
 ### Returning Null and C# AI
 
 [Building your first AI Agent with the Semantic Kernel SDK and C#](https://www.youtube.com/watch?v=ZIBSD8ECuiw)
