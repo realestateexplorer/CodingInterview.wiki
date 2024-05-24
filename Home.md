@@ -1,3 +1,7 @@
+### Angular
+
+[Angular User Notification: A Step-by-Step Guide | Advanced Angular | Hero to Superhero](https://www.youtube.com/watch?v=HzQ6rM1bphs)
+
 ### API related
 
 [Hasan Aboul Hasan](https://www.youtube.com/@hasanaboulhasan)
