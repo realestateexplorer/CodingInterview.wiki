@@ -2,6 +2,8 @@
 
 [Angular User Notification: A Step-by-Step Guide | Advanced Angular | Hero to Superhero](https://www.youtube.com/watch?v=HzQ6rM1bphs)
 
+[Custom Toastr | Taking Your Notifications to the Next Level | Advanced Angular | Hero to Superhero](https://www.youtube.com/watch?v=BwlFJH6E8d8)
+
 ### API related
 
 [Hasan Aboul Hasan](https://www.youtube.com/@hasanaboulhasan)
