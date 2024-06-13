@@ -1,6 +1,6 @@
 ### AI model training
 
-Andrej Karpathy
+[Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
 
 [Let's reproduce GPT-2](https://www.youtube.com/watch?v=l8pRSuU81PU)
 
