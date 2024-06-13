@@ -1,3 +1,9 @@
+### AI model training
+
+Andrej Karpathy
+
+[Let's reproduce GPT-2](https://www.youtube.com/watch?v=l8pRSuU81PU)
+
 ### .Net Aspire
 
 [WHY and HOW to Add .NET Aspire to ANY .NET API and Web App in Minutes](https://www.youtube.com/watch?v=fN3ufsIF7vs)
