@@ -1,5 +1,11 @@
 ### Entity Framework
 
+[dotnet](https://www.youtube.com/@dotnet)
+
+[Entity Framework Core for Beginners](https://www.youtube.com/watch?v=SryQxUeChMc&list=PLdo4fOcmZ0oX7uTkjYwvCJDG2qhcSzwZ6)
+ · 
+[Playlist](https://www.youtube.com/@dotnet)
+
 [ScholarHat](https://www.youtube.com/@ScholarHat)
 
 [Inner Join, Group Join, & Cross Join with LINQ - C# LINQ Tutorial](https://www.youtube.com/watch?v=l_sGN-ndjpg)
