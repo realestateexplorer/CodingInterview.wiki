@@ -1,3 +1,9 @@
+### LINQ
+
+[ScholarHat](https://www.youtube.com/@ScholarHat)
+
+[Inner Join, Group Join, & Cross Join with LINQ - C# LINQ Tutorial](https://www.youtube.com/watch?v=l_sGN-ndjpg)
+
 ### AI model training
 
 [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
