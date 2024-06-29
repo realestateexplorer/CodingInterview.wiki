@@ -1,8 +1,10 @@
-### LINQ
+### Entity Framework
 
 [ScholarHat](https://www.youtube.com/@ScholarHat)
 
 [Inner Join, Group Join, & Cross Join with LINQ - C# LINQ Tutorial](https://www.youtube.com/watch?v=l_sGN-ndjpg)
+
+[Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/?WT.mc_id=EducationalEF-c9-niner)
 
 ### AI model training
 
