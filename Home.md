@@ -14,6 +14,8 @@
 
 [From Concept to Clarity, Prototyping Your Ideas with LinqPad](https://www.youtube.com/watch?v=rYtXX5wDhUg)
 
+[https://github.com/sgoguen/linqpad](https://github.com/sgoguen/linqpad)
+
 ### AI model training
 
 [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
