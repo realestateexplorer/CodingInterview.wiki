@@ -16,6 +16,10 @@
 
 [https://github.com/sgoguen/linqpad](https://github.com/sgoguen/linqpad)
 
+[Episode 11: LINQPad with Joseph Albahari](https://unhandledexceptionpodcast.com/posts/0011-linqpad/)
+
+[LINQPad Tips and Tricks](https://www.danclarke.com/linqpad-tips-and-tricks)
+
 ### AI model training
 
 [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
