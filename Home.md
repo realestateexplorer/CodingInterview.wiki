@@ -12,6 +12,8 @@
 
 [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/?WT.mc_id=EducationalEF-c9-niner)
 
+[From Concept to Clarity, Prototyping Your Ideas with LinqPad](https://www.youtube.com/watch?v=rYtXX5wDhUg)
+
 ### AI model training
 
 [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
