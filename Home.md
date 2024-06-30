@@ -15,11 +15,14 @@
 [From Concept to Clarity, Prototyping Your Ideas with LinqPad](https://www.youtube.com/watch?v=rYtXX5wDhUg)
 
 [https://github.com/sgoguen/linqpad](https://github.com/sgoguen/linqpad)
-[LINQPad Tutorial - SQL and LINQ Made Easy with LinqPad - C#.NET](https://www.youtube.com/watch?v=l1VDKM9tXSs)
 
 [Episode 11: LINQPad with Joseph Albahari](https://unhandledexceptionpodcast.com/posts/0011-linqpad/)
 
 [LINQPad Tips and Tricks](https://www.danclarke.com/linqpad-tips-and-tricks)
+
+[Full Stack Amigo](https://www.youtube.com/@FullStackAmigo)
+
+[LINQPad Tutorial - SQL and LINQ Made Easy with LinqPad - C#.NET](https://www.youtube.com/watch?v=l1VDKM9tXSs)
 
 ### AI model training
 
