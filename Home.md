@@ -2,6 +2,8 @@
 
 https://www.cdata.com/kb/tech/rest-ado-linqpad.rst
 
+https://gist.github.com/kbrammer/5512319
+
 ### Entity Framework
 
 [dotnet](https://www.youtube.com/@dotnet)
