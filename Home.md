@@ -1,3 +1,13 @@
+### GitHub
+
+[Enhance your workflow with extensions](https://github.com/marketplace/models)
+
+Ultimate Guide to 100% Free AI Modules on GitHub [#github](https://www.youtube.com/hashtag/github) [#openai](https://www.youtube.com/hashtag/openai) [#llamas](https://www.youtube.com/hashtag/llamas) [#azure](https://www.youtube.com/hashtag/azure) [#gpt4](https://www.youtube.com/hashtag/gpt4) [#coding](https://www.youtube.com/hashtag/coding)
+
+[Ultimate Guide to 100% Free AI Modules on GitHub](https://www.youtube.com/watch?v=RBWadYAQze8&t=65s)
+
+Learn Microsoft AI
+
 ### LINQpad
 
 https://www.cdata.com/kb/tech/rest-ado-linqpad.rst
