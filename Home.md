@@ -1,5 +1,9 @@
 ### GitHub
 
+[Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
+
+[ONNX Runtime](https://onnxruntime.ai/)
+
 [Enhance your workflow with extensions](https://github.com/marketplace/models)
 
 Ultimate Guide to 100% Free AI Modules on GitHub [#github](https://www.youtube.com/hashtag/github) [#openai](https://www.youtube.com/hashtag/openai) [#llamas](https://www.youtube.com/hashtag/llamas) [#azure](https://www.youtube.com/hashtag/azure) [#gpt4](https://www.youtube.com/hashtag/gpt4) [#coding](https://www.youtube.com/hashtag/coding)
