@@ -2,6 +2,8 @@
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
 
+[SemanticKernelCookBook](https://github.com/microsoft/SemanticKernelCookBook)
+
 [ONNX Runtime](https://onnxruntime.ai/)
 
 [Enhance your workflow with extensions](https://github.com/marketplace/models)
