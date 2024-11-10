@@ -1,4 +1,8 @@
-### GitHub
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[The Right Way To Return API Errors in .NET](https://www.youtube.com/watch?v=-TGZypSinpw&t=28s)
+
+## GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
 
