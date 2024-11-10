@@ -4,6 +4,12 @@
 
 [The Right Way To Return API Errors in .NET](https://www.youtube.com/watch?v=-TGZypSinpw&t=28s)
 
+[Getting Started with Event Sourcing in .NET](https://www.youtube.com/watch?v=n_o-xuuVtmw)
+
+[Getting Started with Dapper in .NET](https://www.youtube.com/watch?v=F1ONxvjdLlc)
+
+[Building Clean Messaging in .NET with NServiceBus](https://www.youtube.com/watch?v=H43eAZAcy58&t=1139s)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
