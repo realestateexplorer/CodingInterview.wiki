@@ -16,6 +16,10 @@
 
 [How to Build & Deploy a FULL SaaS App Using AI (Full 2025 Tutorial)](https://www.youtube.com/watch?v=AaHykKBRchg&t=40s)
 
+[Ankita Kulkarni]()
+
+[Build and Deploy a Full Stack AI SaaS with Next.js 15, React, Stripe, Tailwind | Full Course (2025)](https://www.youtube.com/watch?v=ewxUC_zweBg&t=362s)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
