@@ -1,4 +1,4 @@
-### Resents
+### Recents
 
 [Nick Chapsas](https://www.youtube.com/@nickchapsas)
 
@@ -11,6 +11,10 @@
 [Building Clean Messaging in .NET with NServiceBus](https://www.youtube.com/watch?v=H43eAZAcy58&t=1139s)
 
 [Effective testing in microservice systems - Christian Horsdal - NDC Oslo 2022](https://www.youtube.com/watch?v=8XbuJ_DczL8&t=3063s)
+
+[Mark Gadala-Maria](https://www.youtube.com/@MarkGadala)
+
+[How to Build & Deploy a FULL SaaS App Using AI (Full 2025 Tutorial)](https://www.youtube.com/watch?v=AaHykKBRchg&t=40s)
 
 ### GitHub
 
