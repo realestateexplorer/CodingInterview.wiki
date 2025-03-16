@@ -16,6 +16,10 @@
 
 [How to Build & Deploy a FULL SaaS App Using AI (Full 2025 Tutorial)](https://www.youtube.com/watch?v=AaHykKBRchg&t=40s)
 
+[JavaScript Mastery](https://www.youtube.com/@javascriptmastery)
+
+[Build and Deploy a Fullstack App with Admin Dashboard | Next.js, PostgreSQL, Redis, Auth.js](https://www.youtube.com/watch?v=EZajJGOMWas)
+
 [Ankita Kulkarni]()
 
 [Build and Deploy a Full Stack AI SaaS with Next.js 15, React, Stripe, Tailwind | Full Course (2025)](https://www.youtube.com/watch?v=ewxUC_zweBg&t=362s)
