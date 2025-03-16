@@ -20,6 +20,10 @@
 
 [Build and Deploy a Full Stack AI SaaS with Next.js 15, React, Stripe, Tailwind | Full Course (2025)](https://www.youtube.com/watch?v=ewxUC_zweBg&t=362s)
 
+[Code With Antonio](https://www.youtube.com/@codewithantonio)
+
+[Full Stack YouTube Clone with Next.js 15: React, Tailwind, Drizzle, tRPC (2025)](https://www.youtube.com/watch?v=ArmPzvHTcfQ)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
