@@ -16,6 +16,10 @@
 
 [How to Build & Deploy a FULL SaaS App Using AI (Full 2025 Tutorial)](https://www.youtube.com/watch?v=AaHykKBRchg&t=40s)
 
+[Build Microservices At Your Own Pace with .NET Aspire - Jiachen Jiang - CPH DevFest 2024](https://www.youtube.com/watch?v=JzjCi1Sm22Y)
+
+[Why Everyone Will be Using .NET Aspire /w David Fowler](https://www.youtube.com/watch?v=FPwAGfslTJM)
+
 [JavaScript Mastery](https://www.youtube.com/@javascriptmastery)
 
 [Build and Deploy a Fullstack App with Admin Dashboard | Next.js, PostgreSQL, Redis, Auth.js](https://www.youtube.com/watch?v=EZajJGOMWas)
