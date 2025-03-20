@@ -16,6 +16,8 @@
 
 [How to Build & Deploy a FULL SaaS App Using AI (Full 2025 Tutorial)](https://www.youtube.com/watch?v=AaHykKBRchg&t=40s)
 
+[NO SWAGGER? NO PROBLEM! OpenAPI Made Easy in .NET 9](https://www.youtube.com/watch?v=0qtwYT4n2CM&t=15s)
+
 [Build Microservices At Your Own Pace with .NET Aspire - Jiachen Jiang - CPH DevFest 2024](https://www.youtube.com/watch?v=JzjCi1Sm22Y)
 
 [Why Everyone Will be Using .NET Aspire /w David Fowler](https://www.youtube.com/watch?v=FPwAGfslTJM)
