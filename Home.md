@@ -46,6 +46,11 @@
 
 [Implementing JWT Authentication in ASP.NET Core](https://www.youtube.com/watch?v=3XoXzEPHdTA&t=40s)
 
+
+[Sameer Saini]()
+
+[ASP.NET Web API CRUD Operations - .NET8 and Entity Framework Core Tutorial](https://www.youtube.com/watch?v=6YIRKBsRWVI)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
