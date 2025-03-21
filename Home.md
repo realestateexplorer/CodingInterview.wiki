@@ -36,6 +36,16 @@
 
 [Full Stack YouTube Clone with Next.js 15: React, Tailwind, Drizzle, tRPC (2025)](https://www.youtube.com/watch?v=ArmPzvHTcfQ)
 
+[Patrick God](https://www.youtube.com/@PatrickGod)
+
+[JWT Authentication with .NET 9 🚀 Full Course with Roles, JSON Web Tokens & Refresh Tokens](https://www.youtube.com/watch?v=6EEltKS8AwA)
+
+[EF Core 9 🚀 Database First / DB First (Entity Framework Core 9 / .NET 9) & Code-First Migration](https://www.youtube.com/watch?v=NoDk6JVVLkw)
+
+[Nick Chapsas](https://www.youtube.com/@nickchapsas)
+
+[Implementing JWT Authentication in ASP.NET Core](https://www.youtube.com/watch?v=3XoXzEPHdTA&t=40s)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
