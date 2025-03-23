@@ -51,6 +51,12 @@
 
 [ASP.NET Web API CRUD Operations - .NET8 and Entity Framework Core Tutorial](https://www.youtube.com/watch?v=6YIRKBsRWVI)
 
+[The Angular Book](https://angular-book.dev/#the-angular-book)
+
+[Code with Ahsan](https://www.youtube.com/@CodeWithAhsan)
+
+[MASTER Angular in 90 Minutes with This Crash Course](https://www.youtube.com/watch?v=oUmVFHlwZsI&t=3773s)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
