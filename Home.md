@@ -44,12 +44,14 @@
 
 [Nick Chapsas](https://www.youtube.com/@nickchapsas)
 
-[Implementing JWT Authentication in ASP.NET Core](https://www.youtube.com/watch?v=3XoXzEPHdTA&t=40s)
+[Implementing JWT Authentication in ASP.NET Core](https://www.youtube.com/watch?v=3XoXzEPHdTA&t)
 
 
-[Sameer Saini]()
+[Sameer Saini](https://www.youtube.com/@SameerSaini)
 
 [ASP.NET Web API CRUD Operations - .NET8 and Entity Framework Core Tutorial](https://www.youtube.com/watch?v=6YIRKBsRWVI)
+
+[Angular 17 CRUD with ASP.NET Core Web API using Entity Framework Core - Full Course](https://www.youtube.com/watch?v=fqR-WbmX8PM&t)
 
 [The Angular Book](https://angular-book.dev/#the-angular-book)
 
