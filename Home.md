@@ -57,6 +57,10 @@
 
 [MASTER Angular in 90 Minutes with This Crash Course](https://www.youtube.com/watch?v=oUmVFHlwZsI&t=3773s)
 
+[NgRx Signals Store: Angular State Management Made Simple](https://www.youtube.com/watch?v=g5TvjjeUzMs)
+
+[Angular 19 resource and NgRX Signal Store | Is it really the ULTIMATE State management solution?](https://www.youtube.com/watch?v=8NizpXo4O74&t=31s)
+
 ### GitHub
 
 [Phi-3CookBook](https://github.com/microsoft/Phi-3CookBook)
