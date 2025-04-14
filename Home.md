@@ -1,7 +1,7 @@
 
 Contains Duplicate | Easy |  
 
-![Local Image](assets/Screenshot_123337.png)
+![Local Image](./assets/Screenshot_123337.png)
 
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/assets/Screenshot_123337.png)
 
