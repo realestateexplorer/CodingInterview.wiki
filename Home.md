@@ -4,10 +4,9 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123427.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123512.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123540.png)
-![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123337.png)
-![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123427.png)
-![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123512.png)
-![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123540.png)
+
+###Valid Anagram | Easy |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123609.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123645.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123712.png)
