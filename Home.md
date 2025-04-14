@@ -1,6 +1,10 @@
 
 Contains Duplicate | Easy |  
+
 ![Local Image] ("assets/Screenshot 2025-04-13 123337.png")
+
+![Local Image] (https://www.iana.org/_img/bookmark_icon.ico)
+
   |   | Valid Anagram | Easy |  
   |   | Two Sum | Easy |  
   |   | Group Anagrams | Medium |  
