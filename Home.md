@@ -1,6 +1,6 @@
 
 Contains Duplicate | Easy |  
-![Local Image](Screenshot 2025-04-13 123337.png)
+![Local Image](assets/Screenshot 2025-04-13 123337.png)
   |   | Valid Anagram | Easy |  
   |   | Two Sum | Easy |  
   |   | Group Anagrams | Medium |  
