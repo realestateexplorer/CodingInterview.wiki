@@ -38,10 +38,17 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124753.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124817.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124840.png)
+
+### Encode and Decode Strings | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124907.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124940.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125030.png)
-[![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125054.png)
+
+### Product of Array Except Self | Medium |
+
+[]![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125054.png)
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125115.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125150.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125214.png)
@@ -101,13 +108,11 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131619.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131645.png)
 
-### Encode and Decode Strings | Medium |
-
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131707.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131729.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131747.png)
 
-### Product of Array Except Self | Medium |
+
 
 [![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142045.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142109.png)
