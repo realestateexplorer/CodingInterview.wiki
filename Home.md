@@ -1,5 +1,41 @@
 
-
+Contains Duplicate | Easy |  
+![Local Image](Screenshot 2025-04-13 123337.png)
+  |   | Valid Anagram | Easy |  
+  |   | Two Sum | Easy |  
+  |   | Group Anagrams | Medium |  
+  |   | Top K Frequent Elements | Medium |  
+  |   | Encode and Decode Strings | Medium |  
+  |   | Product of Array Except Self | Medium |  
+  |   | Valid Sudoku | Medium |  
+  |   | Longest Consecutive Sequence | Medium |  
+  |   | Valid Palindrome | Easy |  
+  |   | Two Sum II Input Array Is Sorted | Medium |  
+  |   | 3Sum | Medium |  
+  |   | Container With Most Water | Medium |  
+  |   | Trapping Rain Water | Hard |  
+  |   | Best Time to Buy And Sell Stock | Easy |  
+  |   | Longest Substring Without Repeating Characters | Medium |  
+  |   | Longest Repeating Character Replacement | Medium |  
+  |   | Permutation In String | Medium |  
+  |   | Minimum Window Substring | Hard |  
+  |   | Sliding Window Maximum | Hard |  
+  |   | Valid Parentheses | Easy |  
+  |   | Min Stack | Medium |  
+  |   | Evaluate Reverse Polish Notation | Medium |  
+  |   | Generate Parentheses | Medium |  
+  |   | Daily Temperatures | Medium |  
+  |   | Car Fleet | Medium |  
+  |   | Largest Rectangle In Histogram | Hard |  
+  |   | Binary Search | Easy |  
+  |   | Search a 2D Matrix | Medium |  
+  |   | Koko Eating Bananas | Medium |  
+  |   | Find Minimum In Rotated Sorted Array | Medium |  
+  |   | Search In Rotated Sorted Array | Medium |  
+  |   | Time Based Key Value Store | Medium |  
+  |   | Median of Two Sorted Arrays | Hard |  
+  |   | Reverse Linked List | Easy |  
+  |   | Merge Two Sorted Lists
 
 ### Recents
 
@@ -1607,3 +1643,39 @@ public class Solution {
         return hammingWeight;
     }
 }
+[Contains Duplicate ](https://neetcode.io/problems/duplicate-integer)  	
+[Valid Anagram ](https://neetcode.io/problems/is-anagram)  	
+[Two Sum ](https://neetcode.io/problems/two-integer-sum)  	
+[Group Anagrams ](https://neetcode.io/problems/anagram-groups)  	
+Top K Frequent Elements   	
+[Encode and Decode Strings ](https://neetcode.io/problems/string-encode-and-decode)  	
+Product of Array Except Self   	
+[Valid Sudoku ](https://neetcode.io/problems/valid-sudoku)  	
+Longest Consecutive Sequence   	
+[Valid Palindrome ](https://neetcode.io/problems/is-palindrome)  	
+[Two Sum II Input Array Is Sorted ](https://neetcode.io/problems/two-integer-sum-ii)  	
+3Sum   	
+[Container With Most Water ](https://neetcode.io/problems/max-water-container)  	
+Trapping Rain Water   	
+[Best Time to Buy And Sell Stock ](https://neetcode.io/problems/buy-and-sell-crypto)  	
+[Longest Substring Without Repeating Characters ](https://neetcode.io/problems/longest-substring-without-duplicates)  	
+Longest Repeating Character Replacement   	
+[Permutation In String ](https://neetcode.io/problems/permutation-string)  	
+Minimum Window Substring   	
+[Sliding Window Maximum ](https://neetcode.io/problems/sliding-window-maximum)  	
+[Valid Parentheses ](https://neetcode.io/problems/validate-parentheses)  	
+[Min Stack ](https://neetcode.io/problems/minimum-stack)  	
+Evaluate Reverse Polish Notation   	
+[Generate Parentheses ](https://neetcode.io/problems/generate-parentheses)  	
+Daily Temperatures   	
+[Car Fleet ](https://neetcode.io/problems/car-fleet)  	
+Largest Rectangle In Histogram   	
+[Binary Search ](https://neetcode.io/problems/binary-search)  	
+[Search a 2D Matrix ](https://neetcode.io/problems/search-2d-matrix)  	
+Koko Eating Bananas   	
+[Find Minimum In Rotated Sorted Array ](https://neetcode.io/problems/find-minimum-in-rotated-sorted-array)  	
+Search In Rotated Sorted Array   	
+[Time Based Key Value Store ](https://neetcode.io/problems/time-based-key-value-store)  	
+Median of Two Sorted Arrays   	
+[Reverse Linked List ](https://neetcode.io/problems/reverse-a-linked-list)  	
+Merge Two Sorted Lists
