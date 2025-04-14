@@ -23,6 +23,9 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124128.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124148.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124209.png)
+
+### Group Anagrams | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124235.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124314.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124412.png)
@@ -195,7 +198,7 @@
 
 
 
-### Group Anagrams | Medium |  
+
 ### Top K Frequent Elements | Medium |  
 ### Encode and Decode Strings | Medium |  
 ### Product of Array Except Self | Medium |  
