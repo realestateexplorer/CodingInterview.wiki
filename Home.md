@@ -13,6 +13,9 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123807.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123835.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123857.png)
+
+### Two Sum | Easy |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123931.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123955.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124033.png)
@@ -190,41 +193,41 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_150410.png)
 
 
-###Valid Anagram | Easy |  
-  |   | Two Sum | Easy |  
-  |   | Group Anagrams | Medium |  
-  |   | Top K Frequent Elements | Medium |  
-  |   | Encode and Decode Strings | Medium |  
-  |   | Product of Array Except Self | Medium |  
-  |   | Valid Sudoku | Medium |  
-  |   | Longest Consecutive Sequence | Medium |  
-  |   | Valid Palindrome | Easy |  
-  |   | Two Sum II Input Array Is Sorted | Medium |  
-  |   | 3Sum | Medium |  
-  |   | Container With Most Water | Medium |  
-  |   | Trapping Rain Water | Hard |  
-  |   | Best Time to Buy And Sell Stock | Easy |  
-  |   | Longest Substring Without Repeating Characters | Medium |  
-  |   | Longest Repeating Character Replacement | Medium |  
-  |   | Permutation In String | Medium |  
-  |   | Minimum Window Substring | Hard |  
-  |   | Sliding Window Maximum | Hard |  
-  |   | Valid Parentheses | Easy |  
-  |   | Min Stack | Medium |  
-  |   | Evaluate Reverse Polish Notation | Medium |  
-  |   | Generate Parentheses | Medium |  
-  |   | Daily Temperatures | Medium |  
-  |   | Car Fleet | Medium |  
-  |   | Largest Rectangle In Histogram | Hard |  
-  |   | Binary Search | Easy |  
-  |   | Search a 2D Matrix | Medium |  
-  |   | Koko Eating Bananas | Medium |  
-  |   | Find Minimum In Rotated Sorted Array | Medium |  
-  |   | Search In Rotated Sorted Array | Medium |  
-  |   | Time Based Key Value Store | Medium |  
-  |   | Median of Two Sorted Arrays | Hard |  
-  |   | Reverse Linked List | Easy |  
-  |   | Merge Two Sorted Lists
+
+
+### Group Anagrams | Medium |  
+### Top K Frequent Elements | Medium |  
+### Encode and Decode Strings | Medium |  
+### Product of Array Except Self | Medium |  
+### Valid Sudoku | Medium |  
+### Longest Consecutive Sequence | Medium |  
+### Valid Palindrome | Easy |  
+### Two Sum II Input Array Is Sorted | Medium |  
+### 3Sum | Medium |  
+### Container With Most Water | Medium |  
+### Trapping Rain Water | Hard |  
+### Best Time to Buy And Sell Stock | Easy |  
+### Longest Substring Without Repeating Characters | Medium |  
+### Longest Repeating Character Replacement | Medium |  
+### Permutation In String | Medium |  
+### Minimum Window Substring | Hard |  
+### Sliding Window Maximum | Hard |  
+### Valid Parentheses | Easy |  
+### Min Stack | Medium |  
+### Evaluate Reverse Polish Notation | Medium |  
+### Generate Parentheses | Medium |  
+### Daily Temperatures | Medium |  
+### Car Fleet | Medium |  
+### Largest Rectangle In Histogram | Hard |  
+### Binary Search | Easy |  
+### Search a 2D Matrix | Medium |  
+### Koko Eating Bananas | Medium |  
+### Find Minimum In Rotated Sorted Array | Medium |  
+### Search In Rotated Sorted Array | Medium |  
+### Time Based Key Value Store | Medium |  
+### Median of Two Sorted Arrays | Hard |  
+### Reverse Linked List | Easy |  
+### Merge Two Sorted Lists
 
 ### Recents
 
