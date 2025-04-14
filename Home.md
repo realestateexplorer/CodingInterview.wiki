@@ -41,7 +41,7 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124907.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_124940.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125030.png)
-![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125054.png)
+[![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125054.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125115.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125150.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_125214.png)
