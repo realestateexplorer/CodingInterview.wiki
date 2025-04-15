@@ -100,16 +100,21 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131210.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131235.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131259.png)
+
+### Longest Substring Without Repeating Characters | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131326.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131350.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131415.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131444.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131514.png)
+
+### Longest Repeating Character Replacement | Medium |  
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131539.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131600.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131619.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131645.png)
-
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131707.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131729.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131747.png)
