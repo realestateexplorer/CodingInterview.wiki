@@ -127,6 +127,9 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142520.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142547.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142616.png)
+
+### Min Stack | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142645.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142718.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142743.png)
@@ -134,12 +137,12 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142841.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142905.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142931.png)
+
+### Evaluate Reverse Polish Notation | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143002.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143020.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143052.png)
-
-### Evaluate Reverse Polish Notation | Medium |  
-
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143119.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143221.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143242.png)
@@ -255,7 +258,7 @@
 ### Minimum Window Substring | Hard |  
 ### Sliding Window Maximum | Hard |  
 ### Valid Parentheses | Easy |  
-### Min Stack | Medium |  
+### Min Stack | Medium |
 ### Evaluate Reverse Polish Notation | Medium |  
 ### Generate Parentheses | Medium |  
 ### Daily Temperatures | Medium |
