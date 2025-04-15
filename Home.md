@@ -114,7 +114,7 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131729.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_131747.png)
 
-
+### Permutation In String | Medium |  
 
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142045.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142109.png)
@@ -123,12 +123,15 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142234.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142301.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142422.png)
+
+### Valid Parentheses | Easy |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142459.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142520.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142547.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142616.png)
 
-### Min Stack | Medium |
+### Minimum Stack | Medium |
 
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142645.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_142718.png)
@@ -257,7 +260,7 @@
 ### Permutation In String | Medium |  
 ### Minimum Window Substring | Hard |  
 ### Sliding Window Maximum | Hard |  
-### Valid Parentheses | Easy |  
+### Valid Parentheses | Easy |
 ### Min Stack | Medium |
 ### Evaluate Reverse Polish Notation | Medium |  
 ### Generate Parentheses | Medium |  
