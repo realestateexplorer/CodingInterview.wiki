@@ -151,12 +151,18 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143626.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143651.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143712.png)
+
+### Daily Temperatures | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143743.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143804.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143826.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143901.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143929.png)
-[![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143955.png)
+![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_143955.png)
+
+### Car Fleet | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144025.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144057.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144121.png)
@@ -246,8 +252,8 @@
 ### Min Stack | Medium |  
 ### Evaluate Reverse Polish Notation | Medium |  
 ### Generate Parentheses | Medium |  
-### Daily Temperatures | Medium |  
-### Car Fleet | Medium |  
+### Daily Temperatures | Medium |
+### Car Fleet | Medium |
 ### Largest Rectangle In Histogram | Hard |  
 ### Binary Search | Easy |
 ### Search a 2D Matrix | Medium |  
