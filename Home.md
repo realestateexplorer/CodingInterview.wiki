@@ -162,12 +162,18 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144121.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144147.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144206.png)
+
+### Binary Search | Easy |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144232.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144303.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144331.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144358.png)
-[![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144423.png)
+![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144423.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144458.png)
+
+### Search a 2D Matrix | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144531.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144555.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144621.png)
@@ -243,7 +249,7 @@
 ### Daily Temperatures | Medium |  
 ### Car Fleet | Medium |  
 ### Largest Rectangle In Histogram | Hard |  
-### Binary Search | Easy |  
+### Binary Search | Easy |
 ### Search a 2D Matrix | Medium |  
 ### Koko Eating Bananas | Medium |
 ### Find Minimum In Rotated Sorted Array | Medium |  
