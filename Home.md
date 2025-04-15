@@ -176,16 +176,25 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144759.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144825.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144847.png)
+
+### Koko Eating Bananas | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144914.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_144946.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145016.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145045.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145112.png)
+
+### Find Minimum In Rotated Sorted Array | Medium | 
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145140.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145207.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145234.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145303.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145331.png)
+
+### Search In Rotated Sorted Array | Medium |
+
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145356.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145419.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145505.png)
@@ -195,7 +204,7 @@
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145715.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145743.png)
 
-### Median of Two Sorted Arrays | Hard | 
+### Time Based Key Value Store | Medium |  
 
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145813.png)
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_145859.png)
@@ -236,7 +245,7 @@
 ### Largest Rectangle In Histogram | Hard |  
 ### Binary Search | Easy |  
 ### Search a 2D Matrix | Medium |  
-### Koko Eating Bananas | Medium |  
+### Koko Eating Bananas | Medium |
 ### Find Minimum In Rotated Sorted Array | Medium |  
 ### Search In Rotated Sorted Array | Medium |  
 ### Time Based Key Value Store | Medium |  
