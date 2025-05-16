@@ -1,3 +1,564 @@
+***
+Okay, there are several ways to find unique characters and their counts in a string in C#. The most common and efficient way is to use a `Dictionary<char, int>`.
+
+Here's a complete example demonstrating this:
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq; // For the LINQ alternative
+
+public class CharacterCounter
+{
+    public static Dictionary<char, int> GetCharacterCounts(string inputString)
+    {
+        // Handle null or empty strings as an edge case
+        if (string.IsNullOrEmpty(inputString))
+        {
+            return new Dictionary<char, int>(); // Return an empty dictionary
+        }
+
+        Dictionary<char, int> charCounts = new Dictionary<char, int>();
+
+        foreach (char c in inputString)
+        {
+            if (charCounts.ContainsKey(c))
+            {
+                charCounts[c]++; // Increment count if character is already in dictionary
+            }
+            else
+            {
+                charCounts.Add(c, 1); // Add character to dictionary with count 1
+            }
+        }
+        return charCounts;
+    }
+
+    // Alternative using LINQ (more concise for some)
+    public static Dictionary<char, int> GetCharacterCountsLinq(string inputString)
+    {
+        if (string.IsNullOrEmpty(inputString))
+        {
+            return new Dictionary<char, int>();
+        }
+
+        return inputString
+            .GroupBy(c => c) // Group by each character
+            .ToDictionary(g => g.Key, g => g.Count()); // Create a dictionary from the groups
+    }
+
+    public static void Main(string[] args)
+    {
+        string testString1 = "hello world";
+        string testString2 = "Programming Puzzles!";
+        string testString3 = "Mississippi";
+        string emptyString = "";
+        string nullString = null;
+
+        Console.WriteLine($"--- Analyzing: \"{testString1}\" ---");
+        Dictionary<char, int> counts1 = GetCharacterCounts(testString1);
+        PrintCounts(counts1);
+
+        Console.WriteLine($"\n--- Analyzing (LINQ): \"{testString1}\" ---");
+        Dictionary<char, int> counts1Linq = GetCharacterCountsLinq(testString1);
+        PrintCounts(counts1Linq);
+
+        Console.WriteLine($"\n--- Analyzing: \"{testString2}\" ---");
+        Dictionary<char, int> counts2 = GetCharacterCounts(testString2);
+        PrintCounts(counts2);
+
+        Console.WriteLine($"\n--- Analyzing: \"{testString3}\" ---");
+        Dictionary<char, int> counts3 = GetCharacterCounts(testString3);
+        PrintCounts(counts3);
+
+        Console.WriteLine($"\n--- Analyzing: Empty String ---");
+        Dictionary<char, int> countsEmpty = GetCharacterCounts(emptyString);
+        PrintCounts(countsEmpty);
+
+        Console.WriteLine($"\n--- Analyzing: Null String ---");
+        Dictionary<char, int> countsNull = GetCharacterCounts(nullString);
+        PrintCounts(countsNull);
+    }
+
+    public static void PrintCounts(Dictionary<char, int> counts)
+    {
+        if (counts.Count == 0)
+        {
+            Console.WriteLine("No characters found or string was empty/null.");
+            return;
+        }
+        Console.WriteLine("Unique characters and their counts:");
+        foreach (KeyValuePair<char, int> kvp in counts)
+        {
+            // Special handling for space to make it more visible
+            char displayChar = kvp.Key == ' ' ? '_' : kvp.Key;
+            Console.WriteLine($"'{displayChar}': {kvp.Value}");
+        }
+    }
+}
+```
+
+**Explanation:**
+
+1.  **`GetCharacterCounts(string inputString)` Method:**
+    *   **Edge Case Handling:** It first checks if the `inputString` is `null` or empty. If so, it returns an empty dictionary.
+    *   **`Dictionary<char, int> charCounts`:** A dictionary is created.
+        *   The `char` will be the unique character (the key).
+        *   The `int` will be its frequency/count (the value).
+    *   **`foreach (char c in inputString)`:** The code iterates through each character `c` in the input string.
+    *   **`if (charCounts.ContainsKey(c))`:** It checks if the character `c` is already a key in the `charCounts` dictionary.
+        *   If **yes**, it means we've encountered this character before, so we increment its count: `charCounts[c]++;`.
+        *   If **no**, it's the first time we're seeing this character, so we add it to the dictionary with a count of 1: `charCounts.Add(c, 1);`.
+    *   **Return `charCounts`:** After iterating through all characters, the dictionary containing unique characters and their counts is returned.
+
+2.  **`GetCharacterCountsLinq(string inputString)` Method (Alternative):**
+    *   This version uses LINQ (Language Integrated Query) for a more concise solution.
+    *   **`inputString.GroupBy(c => c)`:** This groups all identical characters together. For example, "hello" would result in groups for 'h', 'e', 'l', 'l', 'o'. The 'l' group would contain two 'l's.
+    *   **`.ToDictionary(g => g.Key, g => g.Count())`:** This converts the grouped results into a dictionary.
+        *   `g.Key`: The character itself (the grouping key).
+        *   `g.Count()`: The number of items in that group (which is the frequency of the character).
+
+3.  **`Main` Method:**
+    *   Contains example strings.
+    *   Calls both `GetCharacterCounts` and `GetCharacterCountsLinq` to demonstrate their usage.
+    *   Calls `PrintCounts` to display the results in a readable format.
+
+4.  **`PrintCounts` Method:**
+    *   A helper method to iterate through the resulting dictionary and print each character and its count. It also handles the case of an empty dictionary.
+    *   It displays spaces as `_` for better readability in the console.
+
+**Which method to choose?**
+
+*   **`GetCharacterCounts` (Iterative Dictionary):**
+    *   Generally considered very readable and easy to understand, especially for beginners.
+    *   Performance is excellent (typically O(N) where N is the length of the string, as dictionary operations are, on average, O(1)).
+*   **`GetCharacterCountsLinq` (LINQ):**
+    *   More concise and can be more expressive for those familiar with LINQ.
+    *   Performance is also generally good, often comparable to the iterative approach for this specific problem, though LINQ can sometimes have a slight overhead.
+
+Both are valid and good solutions. The choice often comes down to personal preference or team coding style.
+***
+Okay, here are some common C# string manipulation coding questions with solutions. These range from basic to slightly more involved.
+
+**Important Considerations for Interviews:**
+
+*   **Clarify Requirements:** Always ask clarifying questions (e.g., "Is it case-sensitive?", "What about whitespace?", "What should be returned for empty/null input?").
+*   **Edge Cases:** Think about and handle edge cases (empty strings, null strings, strings with all same characters, etc.).
+*   **Efficiency:** Discuss the time and space complexity of your solution.
+*   **Alternative Solutions:** If you know multiple ways to solve it, you can mention them and their trade-offs.
+*   **Readability:** Write clean, understandable code.
+
+---
+
+**1. Reverse a String**
+
+*   **Problem:** Write a function that takes a string as input and returns the string reversed.
+*   **Example:** `ReverseString("hello")` should return `"olleh"`.
+
+```csharp
+using System;
+using System.Text; // For StringBuilder
+using System.Linq;  // For LINQ alternative
+
+public class StringProblems
+{
+    // Solution 1: Using a character array (manual approach)
+    public static string ReverseStringManual(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return s;
+        }
+
+        char[] charArray = s.ToCharArray();
+        int left = 0;
+        int right = s.Length - 1;
+
+        while (left < right)
+        {
+            // Swap characters
+            char temp = charArray[left];
+            charArray[left] = charArray[right];
+            charArray[right] = temp;
+
+            left++;
+            right--;
+        }
+        return new string(charArray);
+    }
+
+    // Solution 2: Using StringBuilder
+    public static string ReverseStringWithStringBuilder(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return s;
+        }
+
+        StringBuilder sb = new StringBuilder();
+        for (int i = s.Length - 1; i >= 0; i--)
+        {
+            sb.Append(s[i]);
+        }
+        return sb.ToString();
+    }
+
+    // Solution 3: Using LINQ (concise but might create intermediate collections)
+    public static string ReverseStringWithLinq(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return s;
+        }
+        return new string(s.ToCharArray().Reverse().ToArray());
+    }
+}
+```
+
+*   **Complexity (Manual & StringBuilder):**
+    *   Time: O(N) - where N is the length of the string.
+    *   Space: O(N) - for the new character array or StringBuilder.
+*   **Complexity (LINQ):**
+    *   Time: O(N) - internally it also iterates.
+    *   Space: O(N) - for intermediate arrays.
+
+---
+
+**2. Check if a String is a Palindrome**
+
+*   **Problem:** Write a function that checks if a given string is a palindrome (reads the same forwards and backwards).
+*   **Example:** `IsPalindrome("madam")` should return `true`. `IsPalindrome("hello")` should return `false`.
+*   **Clarifications often needed:** Case-sensitive? Ignore spaces/punctuation? (For this example, let's assume case-sensitive and exact match).
+
+```csharp
+using System;
+
+public class StringProblems
+{
+    public static bool IsPalindrome(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return true; // Or false, depending on definition. Empty string is often considered a palindrome.
+        }
+
+        int left = 0;
+        int right = s.Length - 1;
+
+        while (left < right)
+        {
+            if (s[left] != s[right])
+            {
+                return false;
+            }
+            left++;
+            right--;
+        }
+        return true;
+    }
+
+    // More robust version (ignoring case and non-alphanumeric)
+    public static bool IsPalindromeRobust(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return true;
+        }
+
+        int left = 0;
+        int right = s.Length - 1;
+
+        while (left < right)
+        {
+            // Skip non-alphanumeric characters from the left
+            while (left < right && !char.IsLetterOrDigit(s[left]))
+            {
+                left++;
+            }
+            // Skip non-alphanumeric characters from the right
+            while (left < right && !char.IsLetterOrDigit(s[right]))
+            {
+                right--;
+            }
+
+            if (char.ToLower(s[left]) != char.ToLower(s[right]))
+            {
+                return false;
+            }
+            left++;
+            right--;
+        }
+        return true;
+    }
+}
+```
+
+*   **Complexity:**
+    *   Time: O(N) - as we iterate roughly half the string.
+    *   Space: O(1) - (if not considering the input string itself).
+
+---
+
+**3. Find the First Non-Repeating Character**
+
+*   **Problem:** Given a string, find its first non-repeating character and return it. If all characters repeat, return a special value (e.g., `'\0'` or throw an exception).
+*   **Example:** `FirstNonRepeatingChar("swiss")` should return `'w'`. `FirstNonRepeatingChar("aabbcc")` should return `'\0'`.
+
+```csharp
+using System;
+using System.Collections.Generic;
+
+public class StringProblems
+{
+    public static char FirstNonRepeatingChar(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return '\0'; // Or throw ArgumentException
+        }
+
+        Dictionary<char, int> charCounts = new Dictionary<char, int>();
+
+        // First pass: count character frequencies
+        foreach (char c in s)
+        {
+            if (charCounts.ContainsKey(c))
+            {
+                charCounts[c]++;
+            }
+            else
+            {
+                charCounts[c] = 1;
+            }
+        }
+
+        // Second pass: find the first character with count 1
+        foreach (char c in s)
+        {
+            if (charCounts[c] == 1)
+            {
+                return c;
+            }
+        }
+
+        return '\0'; // No non-repeating character found
+    }
+}
+```
+
+*   **Complexity:**
+    *   Time: O(N) - two passes over the string.
+    *   Space: O(K) - where K is the number of unique characters in the string (at most the size of the character set, e.g., 256 for ASCII).
+
+---
+
+**4. Check if Two Strings are Anagrams**
+
+*   **Problem:** Given two strings, write a function to determine if the second string is an anagram of the first. An anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.
+*   **Example:** `AreAnagrams("listen", "silent")` should return `true`. `AreAnagrams("hello", "billion")` should return `false`.
+*   **Clarifications:** Case-sensitive? Consider spaces? (Assume case-sensitive and no spaces for this basic version).
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+public class StringProblems
+{
+    // Solution 1: Using Sorting
+    public static bool AreAnagramsSort(string s1, string s2)
+    {
+        if (s1 == null || s2 == null || s1.Length != s2.Length)
+        {
+            return false;
+        }
+        if (s1.Length == 0 && s2.Length == 0) // Both empty
+        {
+            return true;
+        }
+
+        char[] arr1 = s1.ToCharArray();
+        char[] arr2 = s2.ToCharArray();
+
+        Array.Sort(arr1);
+        Array.Sort(arr2);
+
+        return new string(arr1).Equals(new string(arr2));
+        // Or a loop: for(int i=0; i<arr1.Length; i++) { if(arr1[i] != arr2[i]) return false; } return true;
+    }
+
+    // Solution 2: Using Character Count (Dictionary)
+    public static bool AreAnagramsCount(string s1, string s2)
+    {
+        if (s1 == null || s2 == null || s1.Length != s2.Length)
+        {
+            return false;
+        }
+        if (s1.Length == 0 && s2.Length == 0)
+        {
+            return true;
+        }
+
+        Dictionary<char, int> charCounts = new Dictionary<char, int>();
+
+        foreach (char c in s1)
+        {
+            if (charCounts.ContainsKey(c))
+            {
+                charCounts[c]++;
+            }
+            else
+            {
+                charCounts[c] = 1;
+            }
+        }
+
+        foreach (char c in s2)
+        {
+            if (!charCounts.ContainsKey(c))
+            {
+                return false; // Character in s2 not in s1
+            }
+            charCounts[c]--;
+            if (charCounts[c] < 0)
+            {
+                return false; // More occurrences of a char in s2 than in s1
+            }
+        }
+
+        // Optional: Verify all counts are zero (though covered by length check and decrement logic)
+        // foreach (int count in charCounts.Values)
+        // {
+        //     if (count != 0) return false;
+        // }
+
+        return true;
+    }
+}
+```
+
+*   **Complexity (Sorting):**
+    *   Time: O(N log N) - due to sorting, where N is the length of the strings.
+    *   Space: O(N) - for character arrays (or O(1) if sorting in place, but strings are immutable in C#, so a new representation is often needed).
+*   **Complexity (Character Count):**
+    *   Time: O(N) - iterating through both strings.
+    *   Space: O(K) - where K is the number of unique characters (size of the character set).
+
+---
+
+**5. Remove Duplicate Characters from a String (Maintain Order)**
+
+*   **Problem:** Given a string, remove duplicate characters so that every character appears once. The order of the first occurrence of characters should be maintained.
+*   **Example:** `RemoveDuplicates("programming")` should return `"progamin"`.
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Linq;
+
+public class StringProblems
+{
+    // Solution 1: Using HashSet and StringBuilder
+    public static string RemoveDuplicates(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return s;
+        }
+
+        HashSet<char> seenChars = new HashSet<char>();
+        StringBuilder resultBuilder = new StringBuilder();
+
+        foreach (char c in s)
+        {
+            if (seenChars.Add(c)) // HashSet.Add returns true if the item was added (i.e., not already present)
+            {
+                resultBuilder.Append(c);
+            }
+        }
+        return resultBuilder.ToString();
+    }
+
+    // Solution 2: Using LINQ (more concise)
+    public static string RemoveDuplicatesLinq(string s)
+    {
+        if (string.IsNullOrEmpty(s))
+        {
+            return s;
+        }
+        return new string(s.Distinct().ToArray());
+    }
+}
+```
+
+*   **Complexity (HashSet & StringBuilder):**
+    *   Time: O(N) - iterating through the string once. `HashSet.Add` is O(1) on average.
+    *   Space: O(K) - for `HashSet` and `StringBuilder`, where K is the number of unique characters.
+*   **Complexity (LINQ):**
+    *   Time: O(N) - `Distinct()` typically uses a hash set internally.
+    *   Space: O(K) - for internal structures and the resulting array.
+
+---
+
+**Example Usage in a `Main` method:**
+
+```csharp
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        Console.WriteLine("--- 1. Reverse String ---");
+        string original = "hello world";
+        Console.WriteLine($"Original: {original}");
+        Console.WriteLine($"Manual Reverse: {StringProblems.ReverseStringManual(original)}");
+        Console.WriteLine($"StringBuilder Reverse: {StringProblems.ReverseStringWithStringBuilder(original)}");
+        Console.WriteLine($"LINQ Reverse: {StringProblems.ReverseStringWithLinq(original)}");
+        Console.WriteLine();
+
+        Console.WriteLine("--- 2. Is Palindrome ---");
+        string p1 = "madam";
+        string p2 = "racecar";
+        string p3 = "hello";
+        string p4 = "A man, a plan, a canal: Panama";
+        Console.WriteLine($"'{p1}' is Palindrome: {StringProblems.IsPalindrome(p1)}");
+        Console.WriteLine($"'{p3}' is Palindrome: {StringProblems.IsPalindrome(p3)}");
+        Console.WriteLine($"'{p4}' is Robust Palindrome: {StringProblems.IsPalindromeRobust(p4)}"); // true
+        Console.WriteLine($"'{p3}' is Robust Palindrome: {StringProblems.IsPalindromeRobust(p3)}"); // false
+        Console.WriteLine();
+
+        Console.WriteLine("--- 3. First Non-Repeating Character ---");
+        string nr1 = "swiss";
+        string nr2 = "aabbccddeeff";
+        string nr3 = "leetcode";
+        Console.WriteLine($"First non-repeating in '{nr1}': '{StringProblems.FirstNonRepeatingChar(nr1)}'"); // w
+        Console.WriteLine($"First non-repeating in '{nr2}': '{StringProblems.FirstNonRepeatingChar(nr2)}'"); // \0 (null char)
+        Console.WriteLine($"First non-repeating in '{nr3}': '{StringProblems.FirstNonRepeatingChar(nr3)}'"); // l
+        Console.WriteLine();
+
+        Console.WriteLine("--- 4. Are Anagrams ---");
+        string a1_1 = "listen"; string a1_2 = "silent";
+        string a2_1 = "triangle"; string a2_2 = "integral";
+        string a3_1 = "apple"; string a3_2 = "applye";
+        Console.WriteLine($"'{a1_1}', '{a1_2}' are anagrams (Sort): {StringProblems.AreAnagramsSort(a1_1, a1_2)}");
+        Console.WriteLine($"'{a2_1}', '{a2_2}' are anagrams (Count): {StringProblems.AreAnagramsCount(a2_1, a2_2)}");
+        Console.WriteLine($"'{a3_1}', '{a3_2}' are anagrams (Count): {StringProblems.AreAnagramsCount(a3_1, a3_2)}");
+        Console.WriteLine();
+
+        Console.WriteLine("--- 5. Remove Duplicates ---");
+        string d1 = "programming";
+        string d2 = "aabbcc";
+        string d3 = "hello world";
+        Console.WriteLine($"Remove duplicates from '{d1}': {StringProblems.RemoveDuplicates(d1)}"); // progamin
+        Console.WriteLine($"Remove duplicates from '{d2}' (LINQ): {StringProblems.RemoveDuplicatesLinq(d2)}"); // abc
+        Console.WriteLine($"Remove duplicates from '{d3}': {StringProblems.RemoveDuplicates(d3)}"); // helo wrd
+        Console.WriteLine();
+    }
+}
+```
+
+Remember to put the `StringProblems` class and the `Program` class in the same namespace or ensure proper accessibility if they are in different files/projects. These examples should give you a good starting point!
+***
 ### Contains Duplicate | Easy |  
 
 ![Local Image](https://github.com/realestateexplorer/CodingInterview/blob/main/assets/Screenshot_123337.png)
