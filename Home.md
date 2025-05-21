@@ -1,4 +1,124 @@
 ***
+Okay, here's a function to add two numbers, written in a few common programming languages.
+
+**1. Python**
+
+```python
+def add_numbers(num1, num2):
+  """
+  Adds two numbers together.
+
+  Args:
+    num1: The first number (can be an integer or a float).
+    num2: The second number (can be an integer or a float).
+
+  Returns:
+    The sum of num1 and num2.
+  """
+  return num1 + num2
+
+# Example usage:
+result1 = add_numbers(5, 10)
+print(f"5 + 10 = {result1}")  # Output: 5 + 10 = 15
+
+result2 = add_numbers(3.5, 2.1)
+print(f"3.5 + 2.1 = {result2}") # Output: 3.5 + 2.1 = 5.6
+
+result3 = add_numbers(-5, 3)
+print(f"-5 + 3 = {result3}")  # Output: -5 + 3 = -2
+```
+
+**2. JavaScript**
+
+```javascript
+function addNumbers(num1, num2) {
+  /**
+   * Adds two numbers together.
+   *
+   * @param {number} num1 - The first number.
+   * @param {number} num2 - The second number.
+   * @returns {number} The sum of num1 and num2.
+   */
+  return num1 + num2;
+}
+
+// Example usage:
+let result1 = addNumbers(7, 8);
+console.log(`7 + 8 = ${result1}`); // Output: 7 + 8 = 15
+
+let result2 = addNumbers(10.2, 0.8);
+console.log(`10.2 + 0.8 = ${result2}`); // Output: 10.2 + 0.8 = 11
+```
+
+**3. C#**
+
+```csharp
+using System;
+
+public class Calculator
+{
+    public static double AddNumbers(double num1, double num2)
+    {
+        // Adds two numbers together.
+        // num1: The first number.
+        // num2: The second number.
+        // Returns: The sum of num1 and num2.
+        return num1 + num2;
+    }
+
+    // You can also create an overload for integers if needed
+    public static int AddNumbers(int num1, int num2)
+    {
+        return num1 + num2;
+    }
+
+    // Example usage (typically in a Main method):
+    // public static void Main(string[] args)
+    // {
+    //     double sumDouble = AddNumbers(5.5, 4.5);
+    //     Console.WriteLine($"5.5 + 4.5 = {sumDouble}"); // Output: 5.5 + 4.5 = 10
+
+    //     int sumInt = AddNumbers(10, 20);
+    //     Console.WriteLine($"10 + 20 = {sumInt}");   // Output: 10 + 20 = 30
+    // }
+}
+```
+To run the C# example, you'd typically put the `Main` method inside the `Calculator` class or another class and call `Calculator.AddNumbers()`.
+
+**4. Java**
+
+```java
+public class Calculator {
+
+    public static double addNumbers(double num1, double num2) {
+        /**
+         * Adds two numbers together.
+         *
+         * @param num1 The first number.
+         * @param num2 The second number.
+         * @return The sum of num1 and num2.
+         */
+        return num1 + num2;
+    }
+
+    // Overload for integers
+    public static int addNumbers(int num1, int num2) {
+        return num1 + num2;
+    }
+
+    // Example usage:
+    // public static void main(String[] args) {
+    //     double sumDouble = addNumbers(2.5, 7.5);
+    //     System.out.println("2.5 + 7.5 = " + sumDouble); // Output: 2.5 + 7.5 = 10.0
+
+    //     int sumInt = addNumbers(100, 50);
+    //     System.out.println("100 + 50 = " + sumInt);   // Output: 100 + 50 = 150
+    // }
+}
+```
+
+Choose the language that best fits your needs! The core logic (`return num1 + num2;`) is very similar across these imperative languages.
+***
 Okay, let's design a relational database schema for a food ordering system. This schema will cover core functionalities like users, restaurants, menus, orders, and payments.
 
 I'll use common SQL syntax. Specifics might vary slightly depending on the database system (e.g., PostgreSQL, MySQL, SQL Server).
